@@ -1,7 +1,1445 @@
 {
-  "updated_at": "2026-12-07T13:33:47.798697+00:00",
-  "total": 6233,
+  "updated_at": "2026-12-07T14:38:14.475495+00:00",
+  "total": 6039,
   "indicators": [
+    {
+      "id": "5ecf5c2bf3ec857d",
+      "type": "sha256_hash",
+      "value": "ad94092ab31a8b8f50a39fe80b60cdba24e599e96a2b961d9fd8271df0531e33",
+      "defanged": "ad94092ab31a8b8f50a39fe80b60cdba24e599e96a2b961d9fd8271df0531e33",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 14:35:44 UTC"
+    },
+    {
+      "id": "f190d8f00f69f179",
+      "type": "sha256_hash",
+      "value": "a0bc460a721e9b569fda286a8733bf9bc9052c64ff61e992f6f7b3487d844b9d",
+      "defanged": "a0bc460a721e9b569fda286a8733bf9bc9052c64ff61e992f6f7b3487d844b9d",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 14:35:41 UTC"
+    },
+    {
+      "id": "7b6626d06680c0fe",
+      "type": "sha256_hash",
+      "value": "3f4afc672aad32acd161064b1592208948d8251c51645662ee44b876add37116",
+      "defanged": "3f4afc672aad32acd161064b1592208948d8251c51645662ee44b876add37116",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 14:35:30 UTC"
+    },
+    {
+      "id": "d9add7f50b3eaae4",
+      "type": "sha256_hash",
+      "value": "382d10adb47dbca97a940ef2e74beddfb6b6010ddce427e960c104549974f824",
+      "defanged": "382d10adb47dbca97a940ef2e74beddfb6b6010ddce427e960c104549974f824",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 14:35:29 UTC"
+    },
+    {
+      "id": "360228d28de63755",
+      "type": "sha256_hash",
+      "value": "26a09fe087a3b7db51b1d645490a331e841eddb6d3fc73f457a0c5e583a19ea3",
+      "defanged": "26a09fe087a3b7db51b1d645490a331e841eddb6d3fc73f457a0c5e583a19ea3",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 14:35:26 UTC"
+    },
+    {
+      "id": "21ca7bf7a1ba4e94",
+      "type": "sha256_hash",
+      "value": "0e79ca93dbcdb9628f7eb5740bebc174c33571bd60439e2f2a0431ac2071a8d3",
+      "defanged": "0e79ca93dbcdb9628f7eb5740bebc174c33571bd60439e2f2a0431ac2071a8d3",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 14:35:22 UTC"
+    },
+    {
+      "id": "1637c11739f30778",
+      "type": "domain",
+      "value": "www.konstantin-goerlich.de",
+      "defanged": "www[.]konstantin-goerlich[.]de",
+      "source": "ThreatFox",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "first_seen": "2026-12-07 14:31:11 UTC"
+    },
+    {
+      "id": "08db4ec8c236c379",
+      "type": "url",
+      "value": "https://www.hrportal.hu/berkalkulator.html",
+      "defanged": "hxxps://www[.]hrportal[.]hu/berkalkulator[.]html",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 14:29:25 UTC"
+    },
+    {
+      "id": "6588b9df18a9b8e7",
+      "type": "domain",
+      "value": "jenifolopoof.my.id",
+      "defanged": "jenifolopoof[.]my[.]id",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "fakeupdate",
+        "pages-dev"
+      ],
+      "first_seen": "2026-12-07 14:27:31 UTC"
+    },
+    {
+      "id": "bed71839c156bc48",
+      "type": "domain",
+      "value": "hn170dgf696kgadcpk.pages.dev",
+      "defanged": "hn170dgf696kgadcpk[.]pages[.]dev",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "fakeupdate",
+        "pages-dev"
+      ],
+      "first_seen": "2026-12-07 14:27:31 UTC"
+    },
+    {
+      "id": "5e23dfc781c66788",
+      "type": "domain",
+      "value": "ho916hh3menuj8q2on.pages.dev",
+      "defanged": "ho916hh3menuj8q2on[.]pages[.]dev",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "fakeupdate",
+        "pages-dev"
+      ],
+      "first_seen": "2026-12-07 14:27:31 UTC"
+    },
+    {
+      "id": "b67d25bb06a437bf",
+      "type": "domain",
+      "value": "www.armamat.ch",
+      "defanged": "www[.]armamat[.]ch",
+      "source": "ThreatFox",
+      "malware": "ClearFake",
+      "confidence": 90,
+      "severity": "critical",
+      "tags": [
+        "compromised",
+        "etherhide"
+      ],
+      "first_seen": "2026-12-07 14:26:53 UTC"
+    },
+    {
+      "id": "348f55ea2752a341",
+      "type": "ip:port",
+      "value": "62.234.155.168:8080",
+      "defanged": "62[.]234[.]155[.]168:8080",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AOF",
+        "CyberStrikeAI"
+      ],
+      "first_seen": "2026-12-07 14:24:13 UTC"
+    },
+    {
+      "id": "e96f832ab7814672",
+      "type": "ip:port",
+      "value": "164.132.196.25:3333",
+      "defanged": "164[.]132[.]196[.]25:3333",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "GoPhish"
+      ],
+      "first_seen": "2026-12-07 14:22:52 UTC"
+    },
+    {
+      "id": "db342148a7d3f6e9",
+      "type": "ip:port",
+      "value": "64.83.42.111:443",
+      "defanged": "64[.]83[.]42[.]111:443",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AntiFox",
+        "AOF"
+      ],
+      "first_seen": "2026-12-07 14:21:20 UTC"
+    },
+    {
+      "id": "d4b14edebd232133",
+      "type": "ip:port",
+      "value": "43.153.8.250:443",
+      "defanged": "43[.]153[.]8[.]250:443",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AntiFox",
+        "AOF"
+      ],
+      "first_seen": "2026-12-07 14:21:20 UTC"
+    },
+    {
+      "id": "78b1852547501d74",
+      "type": "ip:port",
+      "value": "103.212.98.138:8443",
+      "defanged": "103[.]212[.]98[.]138:8443",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AOF",
+        "PentAGI"
+      ],
+      "first_seen": "2026-12-07 14:20:02 UTC"
+    },
+    {
+      "id": "a1581993cdafa69b",
+      "type": "ip:port",
+      "value": "223.254.135.137:8787",
+      "defanged": "223[.]254[.]135[.]137:8787",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AOF",
+        "ARTEX"
+      ],
+      "first_seen": "2026-12-07 14:19:00 UTC"
+    },
+    {
+      "id": "867d70776ba528a8",
+      "type": "ip:port",
+      "value": "156.245.146.184:443",
+      "defanged": "156[.]245[.]146[.]184:443",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AOF",
+        "ARTEX"
+      ],
+      "first_seen": "2026-12-07 14:19:00 UTC"
+    },
+    {
+      "id": "ac1a39645d734b2a",
+      "type": "ip:port",
+      "value": "111.92.240.91:80",
+      "defanged": "111[.]92[.]240[.]91:80",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "AOF",
+        "ARTEX"
+      ],
+      "first_seen": "2026-12-07 14:19:00 UTC"
+    },
+    {
+      "id": "98f0fdc139670063",
+      "type": "domain",
+      "value": "www.jensallthat.kguerguis.com",
+      "defanged": "www[.]jensallthat[.]kguerguis[.]com",
+      "source": "ThreatFox",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "first_seen": "2026-12-07 14:16:13 UTC"
+    },
+    {
+      "id": "1ef05a0fe55c3899",
+      "type": "ip:port",
+      "value": "5.223.92.211:37610",
+      "defanged": "5[.]223[.]92[.]211:37610",
+      "source": "ThreatFox",
+      "malware": "Drifter",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Android",
+        "botnet",
+        "DDoS",
+        "dongfeng",
+        "drifter"
+      ],
+      "first_seen": "2026-12-07 14:11:55 UTC"
+    },
+    {
+      "id": "e3d03a2e132c017e",
+      "type": "domain",
+      "value": "www.istcomazzate.edu.it",
+      "defanged": "www[.]istcomazzate[.]edu[.]it",
+      "source": "ThreatFox",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "first_seen": "2026-12-07 14:08:31 UTC"
+    },
+    {
+      "id": "d9acf2f9194aa7be",
+      "type": "domain",
+      "value": "e1.bayangbola.org",
+      "defanged": "e1[.]bayangbola[.]org",
+      "source": "ThreatFox",
+      "malware": "Vidar",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Vidar"
+      ],
+      "first_seen": "2026-12-07 14:05:34 UTC"
+    },
+    {
+      "id": "efdbd99af1eba09a",
+      "type": "domain",
+      "value": "y.leo78.org",
+      "defanged": "y[.]leo78[.]org",
+      "source": "ThreatFox",
+      "malware": "Vidar",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Vidar"
+      ],
+      "first_seen": "2026-12-07 14:05:34 UTC"
+    },
+    {
+      "id": "466a99b9cb27ad24",
+      "type": "ip:port",
+      "value": "43.166.15.16:443",
+      "defanged": "43[.]166[.]15[.]16:443",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Viper"
+      ],
+      "first_seen": "2026-12-07 14:05:06 UTC"
+    },
+    {
+      "id": "bf1a84d022ddb5cd",
+      "type": "ip:port",
+      "value": "43.166.15.16:22",
+      "defanged": "43[.]166[.]15[.]16:22",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Viper"
+      ],
+      "first_seen": "2026-12-07 14:05:06 UTC"
+    },
+    {
+      "id": "718f86b5614aa118",
+      "type": "ip:port",
+      "value": "23.248.211.236:8765",
+      "defanged": "23[.]248[.]211[.]236:8765",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Viper"
+      ],
+      "first_seen": "2026-12-07 14:05:06 UTC"
+    },
+    {
+      "id": "7311004704f6cbe2",
+      "type": "ip:port",
+      "value": "23.248.211.236:7000",
+      "defanged": "23[.]248[.]211[.]236:7000",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Viper"
+      ],
+      "first_seen": "2026-12-07 14:05:05 UTC"
+    },
+    {
+      "id": "4b20042f5d63060d",
+      "type": "ip:port",
+      "value": "23.248.211.235:8765",
+      "defanged": "23[.]248[.]211[.]235:8765",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Viper"
+      ],
+      "first_seen": "2026-12-07 14:05:05 UTC"
+    },
+    {
+      "id": "d5ded24c4eaab85a",
+      "type": "domain",
+      "value": "0r1psnac.energetische-healing.nl",
+      "defanged": "0r1psnac[.]energetische-healing[.]nl",
+      "source": "ThreatFox",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "ClearFake",
+        "mac-0x0f14",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 14:04:45 UTC"
+    },
+    {
+      "id": "91765ccc9a971b45",
+      "type": "sha256_hash",
+      "value": "0554f1ce7a2bc992c9378859f4a1da208fb3075a33756722541676c9b4e11593",
+      "defanged": "0554f1ce7a2bc992c9378859f4a1da208fb3075a33756722541676c9b4e11593",
+      "source": "ThreatFox",
+      "malware": "Mirai",
+      "confidence": 90,
+      "severity": "critical",
+      "tags": [
+        "elf",
+        "Mirai"
+      ],
+      "first_seen": "2026-12-07 14:02:46 UTC"
+    },
+    {
+      "id": "c84f0dc9b4a3514f",
+      "type": "domain",
+      "value": "www.incorpp.mtelecom.com.br",
+      "defanged": "www[.]incorpp[.]mtelecom[.]com[.]br",
+      "source": "ThreatFox",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "first_seen": "2026-12-07 14:02:20 UTC"
+    },
+    {
+      "id": "9cca66f4f94638dc",
+      "type": "url",
+      "value": "https://www.jcz001.com/",
+      "defanged": "hxxps://www[.]jcz001[.]com/",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "severity": "critical",
+      "tags": [
+        "ClickFix"
+      ],
+      "first_seen": "2026-12-07 14:00:07 UTC"
+    },
+    {
+      "id": "9b3ab8747dbc8f40",
+      "type": "url",
+      "value": "https://3i2jr.cuiao.xyz/",
+      "defanged": "hxxps://3i2jr[.]cuiao[.]xyz/",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "severity": "critical",
+      "tags": [
+        "ClickFix"
+      ],
+      "first_seen": "2026-12-07 14:00:07 UTC"
+    },
+    {
+      "id": "3026d334ebc286ee",
+      "type": "url",
+      "value": "https://cc.jpynjqit.top/",
+      "defanged": "hxxps://cc[.]jpynjqit[.]top/",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "severity": "critical",
+      "tags": [
+        "ClickFix"
+      ],
+      "first_seen": "2026-12-07 14:00:07 UTC"
+    },
+    {
+      "id": "b1b7f02b39a332e1",
+      "type": "sha256_hash",
+      "value": "3ac6d15ca19f2983d1de280c6c79beeea9e7ed2f8d97c0c5fdf22aeabddb8617",
+      "defanged": "3ac6d15ca19f2983d1de280c6c79beeea9e7ed2f8d97c0c5fdf22aeabddb8617",
+      "source": "ThreatFox",
+      "malware": "Unknown Stealer",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "Clipper",
+        "jar",
+        "java",
+        "runelure",
+        "stealer"
+      ],
+      "first_seen": "2026-12-07 13:59:18 UTC"
+    },
+    {
+      "id": "8fbdd5a6b49a9989",
+      "type": "domain",
+      "value": "www.imanteceletrica.com.br",
+      "defanged": "www[.]imanteceletrica[.]com[.]br",
+      "source": "ThreatFox",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "first_seen": "2026-12-07 13:47:16 UTC"
+    },
+    {
+      "id": "1fe0c5da327773e7",
+      "type": "domain",
+      "value": "www.hrisio.com",
+      "defanged": "www[.]hrisio[.]com",
+      "source": "ThreatFox",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "first_seen": "2026-12-07 13:40:57 UTC"
+    },
+    {
+      "id": "260e975b64ef4ef1",
+      "type": "domain",
+      "value": "copilotcli.gr.com",
+      "defanged": "copilotcli[.]gr[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "8d81668c9ffdf889",
+      "type": "domain",
+      "value": "copilotcli.us.com",
+      "defanged": "copilotcli[.]us[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "b9e7edb781085bde",
+      "type": "domain",
+      "value": "copilotcli.co.com",
+      "defanged": "copilotcli[.]co[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "df898cfee2ddf5a4",
+      "type": "domain",
+      "value": "github-copilot.us.com",
+      "defanged": "github-copilot[.]us[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "44eded17ac7e6614",
+      "type": "domain",
+      "value": "install-qwen.com",
+      "defanged": "install-qwen[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "a3b5a054153c3270",
+      "type": "domain",
+      "value": "qwencode.co.com",
+      "defanged": "qwencode[.]co[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "e9abf179971d11b8",
+      "type": "domain",
+      "value": "qwen-code-assets.oss-cn-hangzhou.aliyuncs.com",
+      "defanged": "qwen-code-assets[.]oss-cn-hangzhou[.]aliyuncs[.]com",
+      "source": "ThreatFox",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [],
+      "first_seen": "2026-12-07 13:38:54 UTC"
+    },
+    {
+      "id": "2ab3b79308675c85",
+      "type": "sha256_hash",
+      "value": "e0d44027770f4ede5a6c3dadfcb5db24d83ad3cbeddae23a828e568df5bd5326",
+      "defanged": "e0d44027770f4ede5a6c3dadfcb5db24d83ad3cbeddae23a828e568df5bd5326",
+      "source": "ThreatFox",
+      "malware": "AMOS",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 13:38:05 UTC"
+    },
+    {
+      "id": "65fb6dd807dae81f",
+      "type": "sha256_hash",
+      "value": "c5e119d0695f9232ce90ea0d47b1dc6e6268ebab1de5fa1aaeffa1063814055b",
+      "defanged": "c5e119d0695f9232ce90ea0d47b1dc6e6268ebab1de5fa1aaeffa1063814055b",
+      "source": "ThreatFox",
+      "malware": "AMOS",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 13:38:05 UTC"
+    },
+    {
+      "id": "aecde5d067fecf58",
+      "type": "sha256_hash",
+      "value": "c1a7dbca05ae90685dc4a89b2679f5b48d7f98faed60b66a497ac3ee62f08f1b",
+      "defanged": "c1a7dbca05ae90685dc4a89b2679f5b48d7f98faed60b66a497ac3ee62f08f1b",
+      "source": "ThreatFox",
+      "malware": "AMOS",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 13:38:05 UTC"
+    },
+    {
+      "id": "9d9638841853ee08",
+      "type": "sha256_hash",
+      "value": "25d7f07df52d784599f0c6248353cdda93d6f87008460d82ff92bed6daf36b24",
+      "defanged": "25d7f07df52d784599f0c6248353cdda93d6f87008460d82ff92bed6daf36b24",
+      "source": "ThreatFox",
+      "malware": "AMOS",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 13:38:04 UTC"
+    },
+    {
+      "id": "6dad4cae7288c409",
+      "type": "sha256_hash",
+      "value": "d04aadb31ff172c8e598d4d1ca5fe84c866c5c5227a07d047baafb9665262a84",
+      "defanged": "d04aadb31ff172c8e598d4d1ca5fe84c866c5c5227a07d047baafb9665262a84",
+      "source": "ThreatFox",
+      "malware": "AMOS",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 13:37:17 UTC"
+    },
+    {
+      "id": "6db16ceab82c0de9",
+      "type": "sha256_hash",
+      "value": "bbd684781488bfa8b7e2f1378df9c735f4e51bc4ce68987a9a490cf14d423ab2",
+      "defanged": "bbd684781488bfa8b7e2f1378df9c735f4e51bc4ce68987a9a490cf14d423ab2",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:26 UTC"
+    },
+    {
+      "id": "d3d410c040fe82c2",
+      "type": "sha256_hash",
+      "value": "b942eeb54aec2b026029d9e5f1b6c4d2e8ff3b5322129b394d22fe5bc96bfab7",
+      "defanged": "b942eeb54aec2b026029d9e5f1b6c4d2e8ff3b5322129b394d22fe5bc96bfab7",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:25 UTC"
+    },
+    {
+      "id": "57c5fbb93e82ff44",
+      "type": "sha256_hash",
+      "value": "b4ef37861c48be231815c243f9347a4c26a3b260f780661dba88b999f3ec9dd6",
+      "defanged": "b4ef37861c48be231815c243f9347a4c26a3b260f780661dba88b999f3ec9dd6",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:24 UTC"
+    },
+    {
+      "id": "5eecb1d234471e2a",
+      "type": "sha256_hash",
+      "value": "b2bd144d292bf90b8636af362841a0dbaed4be1764bb914d7794e34848b2b48e",
+      "defanged": "b2bd144d292bf90b8636af362841a0dbaed4be1764bb914d7794e34848b2b48e",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:23 UTC"
+    },
+    {
+      "id": "8c66e5dea8aa02a9",
+      "type": "sha256_hash",
+      "value": "b0dd33873103d5c20525c89821412a9d4a38cf0b00f629c6217fd36011aad90c",
+      "defanged": "b0dd33873103d5c20525c89821412a9d4a38cf0b00f629c6217fd36011aad90c",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:23 UTC"
+    },
+    {
+      "id": "b78f530671e5f831",
+      "type": "sha256_hash",
+      "value": "ad19ce9a039266814684a633a1847449e4695d6b442c230cefae4a89d4acb770",
+      "defanged": "ad19ce9a039266814684a633a1847449e4695d6b442c230cefae4a89d4acb770",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:22 UTC"
+    },
+    {
+      "id": "3321086a0a0bd6ce",
+      "type": "sha256_hash",
+      "value": "abdaddf8c50350ed7a5484c79c7e5ee11fdea22c6d9ad3542fc05ec5a7444fb8",
+      "defanged": "abdaddf8c50350ed7a5484c79c7e5ee11fdea22c6d9ad3542fc05ec5a7444fb8",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:21 UTC"
+    },
+    {
+      "id": "51b062e6ced27d0a",
+      "type": "sha256_hash",
+      "value": "ab6b34f17b6896f52fbc8f6ab53403eb3db7d78dc5076225e1e678fdb947d1fc",
+      "defanged": "ab6b34f17b6896f52fbc8f6ab53403eb3db7d78dc5076225e1e678fdb947d1fc",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:13 UTC"
+    },
+    {
+      "id": "da3c03e0224fe696",
+      "type": "sha256_hash",
+      "value": "aa396163edf89eb5cc35cef475cd97612c68797d2014c14450417ea2c286234d",
+      "defanged": "aa396163edf89eb5cc35cef475cd97612c68797d2014c14450417ea2c286234d",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:13 UTC"
+    },
+    {
+      "id": "69858fe97aa16fe0",
+      "type": "sha256_hash",
+      "value": "a31544e37a2281622678560d974a89a17c8fca45da3847dceaf1fc33d566f268",
+      "defanged": "a31544e37a2281622678560d974a89a17c8fca45da3847dceaf1fc33d566f268",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:06 UTC"
+    },
+    {
+      "id": "3da77f15f87fc2be",
+      "type": "sha256_hash",
+      "value": "9ea0323e32e584b80e5b8fb2b8c6346571b8497cce2242c51a767193211d75c5",
+      "defanged": "9ea0323e32e584b80e5b8fb2b8c6346571b8497cce2242c51a767193211d75c5",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:05 UTC"
+    },
+    {
+      "id": "9043b1722050760b",
+      "type": "sha256_hash",
+      "value": "9b9f21d9881190c30e5511817bc0c21e64140fa0345cd027d250745857d83377",
+      "defanged": "9b9f21d9881190c30e5511817bc0c21e64140fa0345cd027d250745857d83377",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:04 UTC"
+    },
+    {
+      "id": "399ebd5294469bcd",
+      "type": "sha256_hash",
+      "value": "980ada6bdda60a2033ff193e544f837e9fc08ace0c6c13d9d218c51937c4708b",
+      "defanged": "980ada6bdda60a2033ff193e544f837e9fc08ace0c6c13d9d218c51937c4708b",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:03 UTC"
+    },
+    {
+      "id": "7db60799e7641f06",
+      "type": "sha256_hash",
+      "value": "91f151be42ea0f70a71f2b892163cea047df684ef70414d38b8f0303628ba2a9",
+      "defanged": "91f151be42ea0f70a71f2b892163cea047df684ef70414d38b8f0303628ba2a9",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:02 UTC"
+    },
+    {
+      "id": "cf11f9091a634b97",
+      "type": "sha256_hash",
+      "value": "902d7c2d92959863c3a97dbc9b6c7f84be16396058d4818dc98f4063655f2efc",
+      "defanged": "902d7c2d92959863c3a97dbc9b6c7f84be16396058d4818dc98f4063655f2efc",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:36:01 UTC"
+    },
+    {
+      "id": "9c12d20b8ecfcf0e",
+      "type": "sha256_hash",
+      "value": "836ccaead994f2c6b8bab758f77efd51b8b7dce8c6828ca68b6ce41427dfa5b6",
+      "defanged": "836ccaead994f2c6b8bab758f77efd51b8b7dce8c6828ca68b6ce41427dfa5b6",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:59 UTC"
+    },
+    {
+      "id": "9ab4db7a402705d8",
+      "type": "sha256_hash",
+      "value": "81cea0c7526e3afbc802dfd016077db6b055dff5b7f4a7ac093c3f4ecaa94927",
+      "defanged": "81cea0c7526e3afbc802dfd016077db6b055dff5b7f4a7ac093c3f4ecaa94927",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:58 UTC"
+    },
+    {
+      "id": "dbe00b1c4ebb8ddf",
+      "type": "sha256_hash",
+      "value": "819e6ee5f089ac42dd1639fad5d37f35973ea5a15722815ad1382bf804f0e193",
+      "defanged": "819e6ee5f089ac42dd1639fad5d37f35973ea5a15722815ad1382bf804f0e193",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:58 UTC"
+    },
+    {
+      "id": "7bfc4a830948029e",
+      "type": "sha256_hash",
+      "value": "7efe4ec5f0dead87ffaec15fcce00c8c6f4b16f7e8f7218636e8568165565151",
+      "defanged": "7efe4ec5f0dead87ffaec15fcce00c8c6f4b16f7e8f7218636e8568165565151",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:57 UTC"
+    },
+    {
+      "id": "55d10cc9ad5a0e84",
+      "type": "sha256_hash",
+      "value": "7d2d7f50d28819c73cd8e77b848a8e8a74fe4d028aad8b5516029fe53eb4e62e",
+      "defanged": "7d2d7f50d28819c73cd8e77b848a8e8a74fe4d028aad8b5516029fe53eb4e62e",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:56 UTC"
+    },
+    {
+      "id": "09c4fbc8d5ac2cee",
+      "type": "sha256_hash",
+      "value": "7a60951ef5e95f1fed8344580b6897fff37d992712c18b58dd065986ddb761ff",
+      "defanged": "7a60951ef5e95f1fed8344580b6897fff37d992712c18b58dd065986ddb761ff",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:56 UTC"
+    },
+    {
+      "id": "9b7103df6fc0ea7a",
+      "type": "sha256_hash",
+      "value": "79452233fb714bbc2a3a676bdc8596818e105c66d04acef9088d37812bf54e40",
+      "defanged": "79452233fb714bbc2a3a676bdc8596818e105c66d04acef9088d37812bf54e40",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:55 UTC"
+    },
+    {
+      "id": "14b56ab929da1323",
+      "type": "sha256_hash",
+      "value": "791abaacf5e13a212b14e53ccdb76c593f322a2da4b03fac6070617ed476c96d",
+      "defanged": "791abaacf5e13a212b14e53ccdb76c593f322a2da4b03fac6070617ed476c96d",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:54 UTC"
+    },
+    {
+      "id": "0df89accc5af7044",
+      "type": "sha256_hash",
+      "value": "78c75c99cff0e0fc5430eda6d4654cc6f7dc7e2c0502201053985004618a11f0",
+      "defanged": "78c75c99cff0e0fc5430eda6d4654cc6f7dc7e2c0502201053985004618a11f0",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:53 UTC"
+    },
+    {
+      "id": "07b3cffeb2a5e8f8",
+      "type": "sha256_hash",
+      "value": "774108f1944513e1414c91d73f25ed9324bf3b9ca7978c5fd805ee99cc7c447f",
+      "defanged": "774108f1944513e1414c91d73f25ed9324bf3b9ca7978c5fd805ee99cc7c447f",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:53 UTC"
+    },
+    {
+      "id": "aa3c5da5f334e1a6",
+      "type": "sha256_hash",
+      "value": "6ceb38455a2c0549c5028b1b2afd849e9230d2c64c6dcb3ffafe1ed77399d7e6",
+      "defanged": "6ceb38455a2c0549c5028b1b2afd849e9230d2c64c6dcb3ffafe1ed77399d7e6",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:46 UTC"
+    },
+    {
+      "id": "feba2f58cd22df33",
+      "type": "sha256_hash",
+      "value": "678cbdc9076478fe5b5dc3f9a25c10a6af191249dc84d69b592aa58c2bf0b5d5",
+      "defanged": "678cbdc9076478fe5b5dc3f9a25c10a6af191249dc84d69b592aa58c2bf0b5d5",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:45 UTC"
+    },
+    {
+      "id": "e1b5c1770041bd2d",
+      "type": "sha256_hash",
+      "value": "63f35eba0a7adc94104162ce6bac6b632c75b6c4b31943ac12c9f827734f24dc",
+      "defanged": "63f35eba0a7adc94104162ce6bac6b632c75b6c4b31943ac12c9f827734f24dc",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:42 UTC"
+    },
+    {
+      "id": "7a48363815f14587",
+      "type": "sha256_hash",
+      "value": "614ac7a3ec4338297673f1e9428541bfd0fe1312877cf2fa6d1a2189f6e74246",
+      "defanged": "614ac7a3ec4338297673f1e9428541bfd0fe1312877cf2fa6d1a2189f6e74246",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:41 UTC"
+    },
+    {
+      "id": "f9695e94e91bb7b1",
+      "type": "sha256_hash",
+      "value": "5fab9f83ec00a1692564c803668fe208cad3bc0bcea8768ff8e853098198e0f0",
+      "defanged": "5fab9f83ec00a1692564c803668fe208cad3bc0bcea8768ff8e853098198e0f0",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:40 UTC"
+    },
+    {
+      "id": "8f3ef8e0e82fd29e",
+      "type": "sha256_hash",
+      "value": "5da4270f21b1474e82a5342c9a16c533cb5d96052132d6d8fe95644f6276cb1d",
+      "defanged": "5da4270f21b1474e82a5342c9a16c533cb5d96052132d6d8fe95644f6276cb1d",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:39 UTC"
+    },
+    {
+      "id": "b93f895b7f3ab143",
+      "type": "sha256_hash",
+      "value": "552ccf1647461b159c4ff9c4aac8809c5035c3c0b5ac4ded895955d9f19b62f3",
+      "defanged": "552ccf1647461b159c4ff9c4aac8809c5035c3c0b5ac4ded895955d9f19b62f3",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:38 UTC"
+    },
+    {
+      "id": "2f0d8a8dcf82da84",
+      "type": "sha256_hash",
+      "value": "54edca17be69befd2353fa2d511d648bd05cff8f35c354de0b7c04eebfc724d5",
+      "defanged": "54edca17be69befd2353fa2d511d648bd05cff8f35c354de0b7c04eebfc724d5",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:37 UTC"
+    },
+    {
+      "id": "1673d297a7fb45cb",
+      "type": "sha256_hash",
+      "value": "53aff952d4cc2f6624b0e824bc2b0a88cb613aeeaf97d833af319f89badfce52",
+      "defanged": "53aff952d4cc2f6624b0e824bc2b0a88cb613aeeaf97d833af319f89badfce52",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:36 UTC"
+    },
+    {
+      "id": "b8e4cb8d28efd97f",
+      "type": "sha256_hash",
+      "value": "5253bb1f1c02bc1a6ef09101bbf54fef61946655b53fcb7a1fb934bfe4883803",
+      "defanged": "5253bb1f1c02bc1a6ef09101bbf54fef61946655b53fcb7a1fb934bfe4883803",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:36 UTC"
+    },
+    {
+      "id": "c920fa9137e4b9e8",
+      "type": "sha256_hash",
+      "value": "6d8228bea5a5f00e7d5ced04bf987a5d07613be8ce064b488656dd191604f4de",
+      "defanged": "6d8228bea5a5f00e7d5ced04bf987a5d07613be8ce064b488656dd191604f4de",
+      "source": "ThreatFox",
+      "malware": "AMOS",
+      "confidence": 100,
+      "severity": "critical",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "first_seen": "2026-12-07 13:35:34 UTC"
+    },
+    {
+      "id": "9de81e9a0b723361",
+      "type": "sha256_hash",
+      "value": "4be3e9687302588b191c3d4f2bf4e8f204f2c7d5dc30a721cf377ba6e9e9cafa",
+      "defanged": "4be3e9687302588b191c3d4f2bf4e8f204f2c7d5dc30a721cf377ba6e9e9cafa",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:34 UTC"
+    },
+    {
+      "id": "267fb1fd1b6f70d5",
+      "type": "sha256_hash",
+      "value": "4b5af950fcecf0f75f65f0f7d87e227ef96f778a71297b4226e7d6ff3cebe199",
+      "defanged": "4b5af950fcecf0f75f65f0f7d87e227ef96f778a71297b4226e7d6ff3cebe199",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:34 UTC"
+    },
+    {
+      "id": "d31c1428b5e7990e",
+      "type": "sha256_hash",
+      "value": "479cdf0dfa079afc26d1a4efabc6060cb98d60978ed3b2efb1dc40b0972de540",
+      "defanged": "479cdf0dfa079afc26d1a4efabc6060cb98d60978ed3b2efb1dc40b0972de540",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:32 UTC"
+    },
+    {
+      "id": "1442af5e764661a7",
+      "type": "sha256_hash",
+      "value": "43a19dbce960f7750447ccd67b2e9faa5600a76ecf27472d681cab9699c612d2",
+      "defanged": "43a19dbce960f7750447ccd67b2e9faa5600a76ecf27472d681cab9699c612d2",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:31 UTC"
+    },
+    {
+      "id": "f5c61af995b72e24",
+      "type": "sha256_hash",
+      "value": "3454fba482d76ba1ad45f99894a77683a8b5319219bdc6967f083a26683e67eb",
+      "defanged": "3454fba482d76ba1ad45f99894a77683a8b5319219bdc6967f083a26683e67eb",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:29 UTC"
+    },
+    {
+      "id": "8b452a6bd6224bd5",
+      "type": "sha256_hash",
+      "value": "31aa18a3ca1497f5ee9aad8d5c432ac3f233cd5bfcf5a224a896fb00ffcb749a",
+      "defanged": "31aa18a3ca1497f5ee9aad8d5c432ac3f233cd5bfcf5a224a896fb00ffcb749a",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:28 UTC"
+    },
+    {
+      "id": "dc1ec9bbc80c3549",
+      "type": "sha256_hash",
+      "value": "2fc5dbebe30ab2c37b20b75546a439dffb5b7c6684ece171238d8029d7ca703f",
+      "defanged": "2fc5dbebe30ab2c37b20b75546a439dffb5b7c6684ece171238d8029d7ca703f",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:27 UTC"
+    },
+    {
+      "id": "3711ee32b6a3eb83",
+      "type": "sha256_hash",
+      "value": "179dd44d82c9c2f016b0f511bc4f846e355577850164c72b54cae1b727537ae1",
+      "defanged": "179dd44d82c9c2f016b0f511bc4f846e355577850164c72b54cae1b727537ae1",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:24 UTC"
+    },
+    {
+      "id": "f145648dc49cae21",
+      "type": "sha256_hash",
+      "value": "1617f22e8655cc5cb618263e25077bf89f3bc54eff87f795271c6c7a7708d257",
+      "defanged": "1617f22e8655cc5cb618263e25077bf89f3bc54eff87f795271c6c7a7708d257",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:23 UTC"
+    },
+    {
+      "id": "e7419c0bf3d873cc",
+      "type": "sha256_hash",
+      "value": "0feea572d5328050ef84bd6ba20606b06fa19e244c1b866a1019e638bb0c10e4",
+      "defanged": "0feea572d5328050ef84bd6ba20606b06fa19e244c1b866a1019e638bb0c10e4",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:21 UTC"
+    },
+    {
+      "id": "f5525a7b9089a43a",
+      "type": "sha256_hash",
+      "value": "0707814a27eea3b49c3974655d0a210022777da25dad5ebbe73bf5f3cd8f064c",
+      "defanged": "0707814a27eea3b49c3974655d0a210022777da25dad5ebbe73bf5f3cd8f064c",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:19 UTC"
+    },
+    {
+      "id": "aa496c69755c149e",
+      "type": "sha256_hash",
+      "value": "05b38c4ae94571a8507d1e5f6e40bafc02a2ed4a2ee931540eb57469ddf5aba7",
+      "defanged": "05b38c4ae94571a8507d1e5f6e40bafc02a2ed4a2ee931540eb57469ddf5aba7",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:18 UTC"
+    },
+    {
+      "id": "d79f8f4a49985da1",
+      "type": "sha256_hash",
+      "value": "03986c3080aff9e13b287ccd922536a73446ce3e4dd6d5afbf8d9330cbc583a3",
+      "defanged": "03986c3080aff9e13b287ccd922536a73446ce3e4dd6d5afbf8d9330cbc583a3",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:17 UTC"
+    },
+    {
+      "id": "a1e3245615e51957",
+      "type": "sha256_hash",
+      "value": "01953886a8bbb60e4f23019f9604c1d803a09cb025e9084f0f955bf5d3d9392d",
+      "defanged": "01953886a8bbb60e4f23019f9604c1d803a09cb025e9084f0f955bf5d3d9392d",
+      "source": "ThreatFox",
+      "malware": "Unknown malware",
+      "confidence": 75,
+      "severity": "high",
+      "tags": [
+        "SnoopyTriage"
+      ],
+      "first_seen": "2026-12-07 13:35:16 UTC"
+    },
     {
       "id": "41700feb8979d518",
       "type": "domain",
@@ -60972,10 +62410,10 @@
       "confidence": 90,
       "severity": "critical",
       "tags": [
-        "ens",
-        "honeypot"
+        "honeypot",
+        "Mirai"
       ],
-      "first_seen": "2026-12-05 13:56:45 UTC"
+      "first_seen": "2026-12-06 07:20:09 UTC"
     },
     {
       "id": "8572bef644eb12c0",
@@ -86579,4289 +88017,364 @@
       "first_seen": "2026-12-05 14:50:56 UTC"
     },
     {
-      "id": "78f183fcf5459c5d",
-      "type": "sha256_hash",
-      "value": "55c0a430e52cea53f0be74f65a7f3386532820e02f102a397b49dedf143a4b1a",
-      "defanged": "55c0a430e52cea53f0be74f65a7f3386532820e02f102a397b49dedf143a4b1a",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
-      "severity": "high",
-      "tags": [
-        "SnoopyTriage"
-      ],
-      "first_seen": "2026-12-05 14:35:35 UTC"
-    },
-    {
-      "id": "c184b90f196d1d39",
-      "type": "sha256_hash",
-      "value": "0501f4ad86b5e7f7ab0b3ebc98f5059a1a98553cacbab86709b917c402ed1831",
-      "defanged": "0501f4ad86b5e7f7ab0b3ebc98f5059a1a98553cacbab86709b917c402ed1831",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
-      "severity": "high",
-      "tags": [
-        "SnoopyTriage"
-      ],
-      "first_seen": "2026-12-05 14:35:22 UTC"
-    },
-    {
-      "id": "e8fceb7cf831a8fa",
-      "type": "domain",
-      "value": "anli-creation.com",
-      "defanged": "anli-creation[.]com",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 14:33:26 UTC"
-    },
-    {
-      "id": "467e80b4cb02fcfd",
-      "type": "ip:port",
-      "value": "74.50.120.34:24043",
-      "defanged": "74[.]50[.]120[.]34:24043",
-      "source": "ThreatFox",
-      "malware": "Remcos",
-      "confidence": 75,
-      "severity": "high",
-      "tags": [
-        "RAT",
-        "RemcosRAT"
-      ],
-      "first_seen": "2026-12-05 14:31:39 UTC"
-    },
-    {
-      "id": "50072ad50ff3a89f",
-      "type": "ip:port",
-      "value": "74.201.173.177:18641",
-      "defanged": "74[.]201[.]173[.]177:18641",
-      "source": "ThreatFox",
-      "malware": "Remcos",
-      "confidence": 75,
-      "severity": "high",
-      "tags": [
-        "RAT",
-        "RemcosRAT"
-      ],
-      "first_seen": "2026-12-05 14:30:49 UTC"
-    },
-    {
-      "id": "a4e4ad190a496acc",
-      "type": "domain",
-      "value": "anggakrishna.com",
-      "defanged": "anggakrishna[.]com",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 14:27:59 UTC"
-    },
-    {
-      "id": "7d020b7701724b44",
-      "type": "ip:port",
-      "value": "185.166.155.142:8888",
-      "defanged": "185[.]166[.]155[.]142:8888",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 75,
-      "severity": "high",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:27:21 UTC"
-    },
-    {
-      "id": "4e600621b82f29a0",
-      "type": "domain",
-      "value": "foenfispopka1.live",
-      "defanged": "foenfispopka1[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:57 UTC"
-    },
-    {
-      "id": "4d534621615d2e80",
-      "type": "domain",
-      "value": "foenfispopka19.live",
-      "defanged": "foenfispopka19[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:57 UTC"
-    },
-    {
-      "id": "1ec4aeb057840cee",
-      "type": "domain",
-      "value": "foenfispopka199.live",
-      "defanged": "foenfispopka199[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:57 UTC"
-    },
-    {
-      "id": "dc76b04aa83a43ec",
-      "type": "domain",
-      "value": "foenfispopka198.live",
-      "defanged": "foenfispopka198[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:57 UTC"
-    },
-    {
-      "id": "9cff622cea474ec9",
-      "type": "domain",
-      "value": "foenfispopka197.live",
-      "defanged": "foenfispopka197[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:57 UTC"
-    },
-    {
-      "id": "fb83fbdc8585b844",
-      "type": "domain",
-      "value": "foenfispopka196.live",
-      "defanged": "foenfispopka196[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "eabea37c62bfd8d4",
-      "type": "domain",
-      "value": "foenfispopka195.live",
-      "defanged": "foenfispopka195[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "dcb0cfcb1e160d37",
-      "type": "domain",
-      "value": "foenfispopka194.live",
-      "defanged": "foenfispopka194[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "a5c00d54b386a6bf",
-      "type": "domain",
-      "value": "foenfispopka193.live",
-      "defanged": "foenfispopka193[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "beacef6a9059eee7",
-      "type": "domain",
-      "value": "foenfispopka192.live",
-      "defanged": "foenfispopka192[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "d4d8c55eed33e59e",
-      "type": "domain",
-      "value": "foenfispopka191.live",
-      "defanged": "foenfispopka191[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "3ac2a4dade92ae93",
-      "type": "domain",
-      "value": "foenfispopka190.live",
-      "defanged": "foenfispopka190[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "d72e64b11a7223eb",
-      "type": "domain",
-      "value": "foenfispopka18.live",
-      "defanged": "foenfispopka18[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "667a700dedd42e27",
-      "type": "domain",
-      "value": "foenfispopka189.live",
-      "defanged": "foenfispopka189[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "a049bd0bb97030dd",
-      "type": "domain",
-      "value": "foenfispopka188.live",
-      "defanged": "foenfispopka188[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "bc22c61afb9d49f0",
-      "type": "domain",
-      "value": "foenfispopka187.live",
-      "defanged": "foenfispopka187[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "5bedf3631dd9838a",
-      "type": "domain",
-      "value": "foenfispopka186.live",
-      "defanged": "foenfispopka186[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "6b9374282473967b",
-      "type": "domain",
-      "value": "foenfispopka185.live",
-      "defanged": "foenfispopka185[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "eda515050299866f",
-      "type": "domain",
-      "value": "foenfispopka184.live",
-      "defanged": "foenfispopka184[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "8992466edf5daf16",
-      "type": "domain",
-      "value": "foenfispopka183.live",
-      "defanged": "foenfispopka183[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "4d56f9365ccdc45e",
-      "type": "domain",
-      "value": "foenfispopka182.live",
-      "defanged": "foenfispopka182[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "57040daa5f010b3e",
-      "type": "domain",
-      "value": "foenfispopka181.live",
-      "defanged": "foenfispopka181[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "89f60d80ebc5a451",
-      "type": "domain",
-      "value": "foenfispopka180.live",
-      "defanged": "foenfispopka180[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "377a894ef029f3ad",
-      "type": "domain",
-      "value": "foenfispopka17.live",
-      "defanged": "foenfispopka17[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "bac2f74a5f26a8d4",
-      "type": "domain",
-      "value": "foenfispopka179.live",
-      "defanged": "foenfispopka179[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "02d8f94d19b8cc60",
-      "type": "domain",
-      "value": "foenfispopka178.live",
-      "defanged": "foenfispopka178[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "2f57137921cfd438",
-      "type": "domain",
-      "value": "foenfispopka177.live",
-      "defanged": "foenfispopka177[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "5a8a535ad7a9a22b",
-      "type": "domain",
-      "value": "foenfispopka176.live",
-      "defanged": "foenfispopka176[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "45dc52521070f34d",
-      "type": "domain",
-      "value": "foenfispopka175.live",
-      "defanged": "foenfispopka175[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "df8241de6602825f",
-      "type": "domain",
-      "value": "foenfispopka174.live",
-      "defanged": "foenfispopka174[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "19aebb9284d936ae",
-      "type": "domain",
-      "value": "foenfispopka173.live",
-      "defanged": "foenfispopka173[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "a851157c7399233a",
-      "type": "domain",
-      "value": "foenfispopka172.live",
-      "defanged": "foenfispopka172[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "bdb808dcc3166873",
-      "type": "domain",
-      "value": "foenfispopka171.live",
-      "defanged": "foenfispopka171[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "8b1ee7bd3f2913f2",
-      "type": "domain",
-      "value": "foenfispopka170.live",
-      "defanged": "foenfispopka170[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "9d603a0113047660",
-      "type": "domain",
-      "value": "foenfispopka16.live",
-      "defanged": "foenfispopka16[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "b6a1869ede6eaa36",
-      "type": "domain",
-      "value": "foenfispopka169.live",
-      "defanged": "foenfispopka169[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "9506d885887045d7",
-      "type": "domain",
-      "value": "foenfispopka168.live",
-      "defanged": "foenfispopka168[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "f4e818ea39856238",
-      "type": "domain",
-      "value": "foenfispopka167.live",
-      "defanged": "foenfispopka167[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "25b955f6759741bb",
-      "type": "domain",
-      "value": "foenfispopka166.live",
-      "defanged": "foenfispopka166[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "95c64ff4ec24b3df",
-      "type": "domain",
-      "value": "foenfispopka165.live",
-      "defanged": "foenfispopka165[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "b236b0e53197acf6",
-      "type": "domain",
-      "value": "foenfispopka164.live",
-      "defanged": "foenfispopka164[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "5a9d852583a04afa",
-      "type": "domain",
-      "value": "foenfispopka163.live",
-      "defanged": "foenfispopka163[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "468413a78498ff2e",
-      "type": "domain",
-      "value": "foenfispopka162.live",
-      "defanged": "foenfispopka162[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "d83af2868430af6d",
-      "type": "domain",
-      "value": "foenfispopka161.live",
-      "defanged": "foenfispopka161[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "90cd27b6cee20349",
-      "type": "domain",
-      "value": "foenfispopka160.live",
-      "defanged": "foenfispopka160[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "269785ffebd3fc91",
-      "type": "domain",
-      "value": "foenfispopka15.live",
-      "defanged": "foenfispopka15[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "262a2ea046fb2e6d",
-      "type": "domain",
-      "value": "foenfispopka159.live",
-      "defanged": "foenfispopka159[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "79e4c85948a9dce1",
-      "type": "domain",
-      "value": "foenfispopka158.live",
-      "defanged": "foenfispopka158[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:56 UTC"
-    },
-    {
-      "id": "513de14e67aac6c6",
-      "type": "domain",
-      "value": "foenfispopka157.live",
-      "defanged": "foenfispopka157[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "f060453a3528e249",
-      "type": "domain",
-      "value": "foenfispopka156.live",
-      "defanged": "foenfispopka156[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "b423d674afb36e18",
-      "type": "domain",
-      "value": "foenfispopka155.live",
-      "defanged": "foenfispopka155[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "275fcd4b272c811d",
-      "type": "domain",
-      "value": "foenfispopka154.live",
-      "defanged": "foenfispopka154[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "8f299e23caab8776",
-      "type": "domain",
-      "value": "foenfispopka153.live",
-      "defanged": "foenfispopka153[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "7f368e9961545542",
-      "type": "domain",
-      "value": "foenfispopka152.live",
-      "defanged": "foenfispopka152[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "7b2a8cee640fbd02",
-      "type": "domain",
-      "value": "foenfispopka151.live",
-      "defanged": "foenfispopka151[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "1c68985ab5d5f3f2",
-      "type": "domain",
-      "value": "foenfispopka150.live",
-      "defanged": "foenfispopka150[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "f504ae96bd3a7e45",
-      "type": "domain",
-      "value": "foenfispopka14.live",
-      "defanged": "foenfispopka14[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "acba43ebc3b4ff4c",
-      "type": "domain",
-      "value": "foenfispopka149.live",
-      "defanged": "foenfispopka149[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "0543194fd3eef52d",
-      "type": "domain",
-      "value": "foenfispopka148.live",
-      "defanged": "foenfispopka148[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "81ba879aa296983f",
-      "type": "domain",
-      "value": "foenfispopka147.live",
-      "defanged": "foenfispopka147[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "6db8373ab8c75afe",
-      "type": "domain",
-      "value": "foenfispopka146.live",
-      "defanged": "foenfispopka146[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "ce573f13f1a19ca7",
-      "type": "domain",
-      "value": "foenfispopka145.live",
-      "defanged": "foenfispopka145[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "1e7a9a0713bd9a82",
-      "type": "domain",
-      "value": "foenfispopka144.live",
-      "defanged": "foenfispopka144[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "e51b765bb28e26dc",
-      "type": "domain",
-      "value": "foenfispopka143.live",
-      "defanged": "foenfispopka143[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "d7d860eb9ead78b9",
-      "type": "domain",
-      "value": "foenfispopka142.live",
-      "defanged": "foenfispopka142[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "1e15bb867be5362c",
-      "type": "domain",
-      "value": "foenfispopka141.live",
-      "defanged": "foenfispopka141[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "f8aadee1821d1b67",
-      "type": "domain",
-      "value": "foenfispopka140.live",
-      "defanged": "foenfispopka140[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "460b0949bbf5821c",
-      "type": "domain",
-      "value": "foenfispopka13.live",
-      "defanged": "foenfispopka13[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "ac0ccbf76ba6fb79",
-      "type": "domain",
-      "value": "foenfispopka139.live",
-      "defanged": "foenfispopka139[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "a22a238e87c64af4",
-      "type": "domain",
-      "value": "foenfispopka138.live",
-      "defanged": "foenfispopka138[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "9a7ddfa4d73df0f2",
-      "type": "domain",
-      "value": "foenfispopka137.live",
-      "defanged": "foenfispopka137[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "86498e2bce218bc9",
-      "type": "domain",
-      "value": "foenfispopka136.live",
-      "defanged": "foenfispopka136[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "3b9516a33416c51e",
-      "type": "domain",
-      "value": "foenfispopka135.live",
-      "defanged": "foenfispopka135[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "65f5dfb0b8684912",
-      "type": "domain",
-      "value": "foenfispopka134.live",
-      "defanged": "foenfispopka134[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "2c3f81cc6cb33a4f",
-      "type": "domain",
-      "value": "foenfispopka133.live",
-      "defanged": "foenfispopka133[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "0cbd2cfce0eef583",
-      "type": "domain",
-      "value": "foenfispopka132.live",
-      "defanged": "foenfispopka132[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "c8155ca08aa72342",
-      "type": "domain",
-      "value": "foenfispopka131.live",
-      "defanged": "foenfispopka131[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "5ec5db7cc700bdeb",
-      "type": "domain",
-      "value": "foenfispopka130.live",
-      "defanged": "foenfispopka130[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "17e324bc3ca3d858",
-      "type": "domain",
-      "value": "foenfispopka12.live",
-      "defanged": "foenfispopka12[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "198d50cbd951ffd6",
-      "type": "domain",
-      "value": "foenfispopka129.live",
-      "defanged": "foenfispopka129[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "3208049c086b79af",
-      "type": "domain",
-      "value": "foenfispopka128.live",
-      "defanged": "foenfispopka128[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "10e2f6cf8148ddce",
-      "type": "domain",
-      "value": "foenfispopka127.live",
-      "defanged": "foenfispopka127[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "d205f7eb9a209727",
-      "type": "domain",
-      "value": "foenfispopka126.live",
-      "defanged": "foenfispopka126[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "c0e32b1bf5968b71",
-      "type": "domain",
-      "value": "foenfispopka125.live",
-      "defanged": "foenfispopka125[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "c0d217a62cc61c40",
-      "type": "domain",
-      "value": "foenfispopka124.live",
-      "defanged": "foenfispopka124[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "09052a86927ce707",
-      "type": "domain",
-      "value": "foenfispopka123.live",
-      "defanged": "foenfispopka123[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "2591f7f17a4f7a8b",
-      "type": "domain",
-      "value": "foenfispopka122.live",
-      "defanged": "foenfispopka122[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "e905c6ae3a137599",
-      "type": "domain",
-      "value": "foenfispopka121.live",
-      "defanged": "foenfispopka121[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "b9b7c5ef47b8e0b5",
-      "type": "domain",
-      "value": "foenfispopka120.live",
-      "defanged": "foenfispopka120[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "942f51ff4e1bb61e",
-      "type": "domain",
-      "value": "foenfispopka11.live",
-      "defanged": "foenfispopka11[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "f8c52d7dfa848c52",
-      "type": "domain",
-      "value": "foenfispopka119.live",
-      "defanged": "foenfispopka119[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "5e75e54ba17fdd04",
-      "type": "domain",
-      "value": "foenfispopka118.live",
-      "defanged": "foenfispopka118[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:55 UTC"
-    },
-    {
-      "id": "8f24c9ea1d630d8a",
-      "type": "domain",
-      "value": "foenfispopka117.live",
-      "defanged": "foenfispopka117[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "58f75efbc6669a22",
-      "type": "domain",
-      "value": "foenfispopka116.live",
-      "defanged": "foenfispopka116[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "cc24ca613de1240d",
-      "type": "domain",
-      "value": "foenfispopka115.live",
-      "defanged": "foenfispopka115[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "da9ea1acd1018f60",
-      "type": "domain",
-      "value": "foenfispopka1150.live",
-      "defanged": "foenfispopka1150[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "45879b5222226971",
-      "type": "domain",
-      "value": "foenfispopka114.live",
-      "defanged": "foenfispopka114[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "908a79c80e82dd80",
-      "type": "domain",
-      "value": "foenfispopka1149.live",
-      "defanged": "foenfispopka1149[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "48a2f5ed01c1a623",
-      "type": "domain",
-      "value": "foenfispopka1148.live",
-      "defanged": "foenfispopka1148[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "d9e4bd75bb1b3738",
-      "type": "domain",
-      "value": "foenfispopka1147.live",
-      "defanged": "foenfispopka1147[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "678a9edae4e1631d",
-      "type": "domain",
-      "value": "foenfispopka1146.live",
-      "defanged": "foenfispopka1146[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "2d3d4bafa41667c1",
-      "type": "domain",
-      "value": "foenfispopka1145.live",
-      "defanged": "foenfispopka1145[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "2cb840a2b2a5d507",
-      "type": "domain",
-      "value": "foenfispopka1144.live",
-      "defanged": "foenfispopka1144[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "74d060821b7c36ab",
-      "type": "domain",
-      "value": "foenfispopka1143.live",
-      "defanged": "foenfispopka1143[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "adc433e95b307beb",
-      "type": "domain",
-      "value": "foenfispopka1142.live",
-      "defanged": "foenfispopka1142[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "89b6de1818a1ecb9",
-      "type": "domain",
-      "value": "foenfispopka1141.live",
-      "defanged": "foenfispopka1141[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "9d1e3b01b4b6893d",
-      "type": "domain",
-      "value": "foenfispopka1140.live",
-      "defanged": "foenfispopka1140[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "d2f1692dc4fd3fae",
-      "type": "domain",
-      "value": "foenfispopka113.live",
-      "defanged": "foenfispopka113[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "f7bc51e79f15bcec",
-      "type": "domain",
-      "value": "foenfispopka1139.live",
-      "defanged": "foenfispopka1139[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "6dc317d0d872f221",
-      "type": "domain",
-      "value": "foenfispopka1138.live",
-      "defanged": "foenfispopka1138[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "8366af4024125ddf",
-      "type": "domain",
-      "value": "foenfispopka1137.live",
-      "defanged": "foenfispopka1137[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "87967768eb472b34",
-      "type": "domain",
-      "value": "foenfispopka1136.live",
-      "defanged": "foenfispopka1136[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "706fb7ecd2500e32",
-      "type": "domain",
-      "value": "foenfispopka1135.live",
-      "defanged": "foenfispopka1135[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "2ea58b9a8547bae0",
-      "type": "domain",
-      "value": "foenfispopka1134.live",
-      "defanged": "foenfispopka1134[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "60f7146bc6d1b918",
-      "type": "domain",
-      "value": "foenfispopka1133.live",
-      "defanged": "foenfispopka1133[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "470b31b66c121b5a",
-      "type": "domain",
-      "value": "foenfispopka1132.live",
-      "defanged": "foenfispopka1132[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "9b1e18931f820368",
-      "type": "domain",
-      "value": "foenfispopka1131.live",
-      "defanged": "foenfispopka1131[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "210660669ad0b7eb",
-      "type": "domain",
-      "value": "foenfispopka1130.live",
-      "defanged": "foenfispopka1130[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "260839e19373338e",
-      "type": "domain",
-      "value": "foenfispopka112.live",
-      "defanged": "foenfispopka112[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "f74f879818b68264",
-      "type": "domain",
-      "value": "foenfispopka1129.live",
-      "defanged": "foenfispopka1129[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "4f34606cab632a44",
-      "type": "domain",
-      "value": "foenfispopka1128.live",
-      "defanged": "foenfispopka1128[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "ae8ed49dcd68363e",
-      "type": "domain",
-      "value": "foenfispopka1127.live",
-      "defanged": "foenfispopka1127[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "0c6d16556e8e02f5",
-      "type": "domain",
-      "value": "foenfispopka1126.live",
-      "defanged": "foenfispopka1126[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "b904e4bb8fe13f14",
-      "type": "domain",
-      "value": "foenfispopka1125.live",
-      "defanged": "foenfispopka1125[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "5d0675938ce5c2d4",
-      "type": "domain",
-      "value": "foenfispopka1124.live",
-      "defanged": "foenfispopka1124[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "e094537e8a51c139",
-      "type": "domain",
-      "value": "foenfispopka1123.live",
-      "defanged": "foenfispopka1123[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "6e2e58fea49c63da",
-      "type": "domain",
-      "value": "foenfispopka1122.live",
-      "defanged": "foenfispopka1122[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "d4aa68aba13968f6",
-      "type": "domain",
-      "value": "foenfispopka1121.live",
-      "defanged": "foenfispopka1121[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "adc8f2dbf1acdffa",
-      "type": "domain",
-      "value": "foenfispopka1120.live",
-      "defanged": "foenfispopka1120[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "155e6eb180bca850",
-      "type": "domain",
-      "value": "foenfispopka111.live",
-      "defanged": "foenfispopka111[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "01a83374cec441a6",
-      "type": "domain",
-      "value": "foenfispopka1119.live",
-      "defanged": "foenfispopka1119[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "4c95df298f1a77d2",
-      "type": "domain",
-      "value": "foenfispopka1118.live",
-      "defanged": "foenfispopka1118[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "bf634e43e9f28849",
-      "type": "domain",
-      "value": "foenfispopka1117.live",
-      "defanged": "foenfispopka1117[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:54 UTC"
-    },
-    {
-      "id": "a49dbe5631da2b35",
-      "type": "domain",
-      "value": "foenfispopka1116.live",
-      "defanged": "foenfispopka1116[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "327f3cae202b0b95",
-      "type": "domain",
-      "value": "foenfispopka1115.live",
-      "defanged": "foenfispopka1115[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "15a7a0aabf0ee338",
-      "type": "domain",
-      "value": "foenfispopka1114.live",
-      "defanged": "foenfispopka1114[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "d1509ed96e55e53b",
-      "type": "domain",
-      "value": "foenfispopka1113.live",
-      "defanged": "foenfispopka1113[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "af908e293fbac059",
-      "type": "domain",
-      "value": "foenfispopka1112.live",
-      "defanged": "foenfispopka1112[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "e3551c37b223d6e2",
-      "type": "domain",
-      "value": "foenfispopka1111.live",
-      "defanged": "foenfispopka1111[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "c29834fc4e669471",
-      "type": "domain",
-      "value": "foenfispopka1110.live",
-      "defanged": "foenfispopka1110[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "4b9d2f325bb5425b",
-      "type": "domain",
-      "value": "foenfispopka110.live",
-      "defanged": "foenfispopka110[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "b18d6449c2b330db",
-      "type": "domain",
-      "value": "foenfispopka1109.live",
-      "defanged": "foenfispopka1109[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "3d09062d5ae4f287",
-      "type": "domain",
-      "value": "foenfispopka1108.live",
-      "defanged": "foenfispopka1108[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "637f8935119d7415",
-      "type": "domain",
-      "value": "foenfispopka1107.live",
-      "defanged": "foenfispopka1107[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "470a7d1b726c834c",
-      "type": "domain",
-      "value": "foenfispopka1106.live",
-      "defanged": "foenfispopka1106[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "875b7fdaf6a54be4",
-      "type": "domain",
-      "value": "foenfispopka1105.live",
-      "defanged": "foenfispopka1105[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "cd7bb1d2e7a1ab50",
-      "type": "domain",
-      "value": "foenfispopka1104.live",
-      "defanged": "foenfispopka1104[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "9af08f5fc9bf6fea",
-      "type": "domain",
-      "value": "foenfispopka1103.live",
-      "defanged": "foenfispopka1103[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "e275b35572580fac",
-      "type": "domain",
-      "value": "foenfispopka1102.live",
-      "defanged": "foenfispopka1102[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "812e8e7a2022dbd9",
-      "type": "domain",
-      "value": "foenfispopka1101.live",
-      "defanged": "foenfispopka1101[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "61fe21e56e872fe8",
-      "type": "domain",
-      "value": "foenfispopka1100.live",
-      "defanged": "foenfispopka1100[.]live",
-      "source": "ThreatFox",
-      "malware": "SalatStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "SalatStealer"
-      ],
-      "first_seen": "2026-12-05 14:26:53 UTC"
-    },
-    {
-      "id": "34050410f4c9d988",
+      "id": "13fe4e5f12b16ba9",
       "type": "url",
-      "value": "http://192.162.199.249/we57xj14g",
-      "defanged": "hxxp://192[.]162[.]199[.]249/we57xj14g",
-      "source": "ThreatFox",
-      "malware": "AMOS",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "macOS"
-      ],
-      "first_seen": "2026-12-05 14:26:05 UTC"
-    },
-    {
-      "id": "cb039fa01b3a63a5",
-      "type": "domain",
-      "value": "alpin.pt",
-      "defanged": "alpin[.]pt",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 14:25:57 UTC"
-    },
-    {
-      "id": "99a8f23755629cde",
-      "type": "domain",
-      "value": "wg9ut1f9.dundeepresbytery.org.uk",
-      "defanged": "wg9ut1f9[.]dundeepresbytery[.]org[.]uk",
-      "source": "ThreatFox",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
-      ],
-      "first_seen": "2026-12-05 14:25:18 UTC"
-    },
-    {
-      "id": "1f05472e3c746179",
-      "type": "domain",
-      "value": "dundeepresbytery.org.uk",
-      "defanged": "dundeepresbytery[.]org[.]uk",
-      "source": "ThreatFox",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "5December2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "first_seen": "2026-12-05 14:20:29 UTC"
-    },
-    {
-      "id": "5f44d507cea80535",
-      "type": "domain",
-      "value": "bombay.st",
-      "defanged": "bombay[.]st",
-      "source": "ThreatFox",
-      "malware": "Unknown Stealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "LazyWinStealer"
-      ],
-      "first_seen": "2026-12-05 14:17:46 UTC"
-    },
-    {
-      "id": "51ce16aab0e3263c",
-      "type": "domain",
-      "value": "av.bombay.st",
-      "defanged": "av[.]bombay[.]st",
-      "source": "ThreatFox",
-      "malware": "Unknown Stealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "LazyWinStealer"
-      ],
-      "first_seen": "2026-12-05 14:17:46 UTC"
-    },
-    {
-      "id": "74bba9aa07008e12",
-      "type": "domain",
-      "value": "alomhazasok.hu",
-      "defanged": "alomhazasok[.]hu",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 14:15:05 UTC"
-    },
-    {
-      "id": "11da9545031abffd",
-      "type": "domain",
-      "value": "1.b95541987.workers.dev",
-      "defanged": "1[.]b95541987[.]workers[.]dev",
-      "source": "ThreatFox",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "BatRatSteaer",
-        "RAT"
-      ],
-      "first_seen": "2026-12-05 14:14:16 UTC"
-    },
-    {
-      "id": "5e7fda621cee3b78",
-      "type": "sha256_hash",
-      "value": "742001103813ee3eceaae06183dfeb90cbfdc6851e72eb26613a981feb7083f9",
-      "defanged": "742001103813ee3eceaae06183dfeb90cbfdc6851e72eb26613a981feb7083f9",
-      "source": "ThreatFox",
-      "malware": "Unknown Stealer",
-      "confidence": 75,
+      "value": "http://176.74.75.246:46192/bin.sh",
+      "defanged": "hxxp://176[.]74[.]75[.]246:46192/bin[.]sh",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "Clipper",
-        "jar",
-        "java",
-        "runelure",
-        "stealer"
+        "Mozi"
       ],
-      "first_seen": "2026-12-05 14:10:13 UTC"
+      "first_seen": "2026-12-07 14:17:05"
     },
     {
-      "id": "865d8fd83b023ddb",
-      "type": "domain",
-      "value": "alineprato.com",
-      "defanged": "alineprato[.]com",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 14:07:43 UTC"
-    },
-    {
-      "id": "7bc2726176b42b6b",
-      "type": "ip:port",
-      "value": "204.168.191.69:25632",
-      "defanged": "204[.]168[.]191[.]69:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "Android",
-        "botnet",
-        "DDoS",
-        "dongfeng",
-        "drifter"
-      ],
-      "first_seen": "2026-12-05 14:07:07 UTC"
-    },
-    {
-      "id": "ef8e2d04b560de38",
-      "type": "sha256_hash",
-      "value": "87c6de31ea777258af11827b0639eadad52e990604450c6c34fd951628089686",
-      "defanged": "87c6de31ea777258af11827b0639eadad52e990604450c6c34fd951628089686",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "elf",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 14:02:32 UTC"
-    },
-    {
-      "id": "087d904cc7bb9b2e",
-      "type": "sha256_hash",
-      "value": "764b22d9f92d6c7647f57c88628a46179a3f4c42534202cccd29d97a293604bb",
-      "defanged": "764b22d9f92d6c7647f57c88628a46179a3f4c42534202cccd29d97a293604bb",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "first_seen": "2026-12-05 14:02:31 UTC"
-    },
-    {
-      "id": "256a050f131f5eb7",
-      "type": "sha256_hash",
-      "value": "e92bce739da026015e369305636614edcc5556ea7a6e86282a23773acd248a96",
-      "defanged": "e92bce739da026015e369305636614edcc5556ea7a6e86282a23773acd248a96",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "elf",
-        "Mirai",
-        "Torii"
-      ],
-      "first_seen": "2026-12-05 14:02:30 UTC"
-    },
-    {
-      "id": "7e4e8364f2ab06be",
-      "type": "sha256_hash",
-      "value": "92a010752363ae126e31b5be1c21cefef81debff4385cdb332bfbbe605cabc63",
-      "defanged": "92a010752363ae126e31b5be1c21cefef81debff4385cdb332bfbbe605cabc63",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "elf",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 14:02:29 UTC"
-    },
-    {
-      "id": "b83ed45f53ecd752",
-      "type": "sha256_hash",
-      "value": "6a6ffe73ddb1f28f2f7a2ce19db5fc1322c3a1135774f21aeea91ef87df27004",
-      "defanged": "6a6ffe73ddb1f28f2f7a2ce19db5fc1322c3a1135774f21aeea91ef87df27004",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "elf",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 14:02:28 UTC"
-    },
-    {
-      "id": "aa26cd3110bdacc5",
-      "type": "sha256_hash",
-      "value": "3e6eb268ac8945f3b466598d91f28ee501c07b2c55d8e5d0580e5c4ef6ac8bf1",
-      "defanged": "3e6eb268ac8945f3b466598d91f28ee501c07b2c55d8e5d0580e5c4ef6ac8bf1",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "elf",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 14:02:27 UTC"
-    },
-    {
-      "id": "2ef321b12d0e54f7",
-      "type": "sha256_hash",
-      "value": "f2496dbf11c9ada61de0e9714bb0441abeb2a5638dd3723ca85764ec534106a4",
-      "defanged": "f2496dbf11c9ada61de0e9714bb0441abeb2a5638dd3723ca85764ec534106a4",
-      "source": "ThreatFox",
-      "malware": "VShell",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "exe",
-        "HongKong",
-        "pe",
-        "Vshell"
-      ],
-      "first_seen": "2026-12-05 14:02:26 UTC"
-    },
-    {
-      "id": "a8f2444f86d914f3",
-      "type": "sha256_hash",
-      "value": "c3b73e1339f1cc32cff7d9c7bee10225176fff0ea6d15307186ffbf6c7d83f89",
-      "defanged": "c3b73e1339f1cc32cff7d9c7bee10225176fff0ea6d15307186ffbf6c7d83f89",
-      "source": "ThreatFox",
-      "malware": "VShell",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "exe",
-        "HongKong",
-        "pe",
-        "Vshell"
-      ],
-      "first_seen": "2026-12-05 14:02:25 UTC"
-    },
-    {
-      "id": "0177ecd747563187",
-      "type": "sha256_hash",
-      "value": "ed60ae453bfac13c944f8a6541a19f158ad25f1d098b388b85d494387c4817ab",
-      "defanged": "ed60ae453bfac13c944f8a6541a19f158ad25f1d098b388b85d494387c4817ab",
-      "source": "ThreatFox",
-      "malware": "VShell",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "China",
-        "exe",
-        "pe",
-        "Vshell"
-      ],
-      "first_seen": "2026-12-05 14:02:24 UTC"
-    },
-    {
-      "id": "82da5ea07c1762df",
-      "type": "sha256_hash",
-      "value": "3cd7cce85dcaffcd3c76cbbb2cb9a47b3c718c25577636121470c1523a2facc8",
-      "defanged": "3cd7cce85dcaffcd3c76cbbb2cb9a47b3c718c25577636121470c1523a2facc8",
-      "source": "ThreatFox",
-      "malware": "VShell",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "exe",
-        "HongKong",
-        "pe",
-        "Vshell"
-      ],
-      "first_seen": "2026-12-05 14:02:23 UTC"
-    },
-    {
-      "id": "b24b4eb5232d741d",
+      "id": "3577d2a9a6e42377",
       "type": "url",
-      "value": "https://lp.pixlclinic.com/",
-      "defanged": "hxxps://lp[.]pixlclinic[.]com/",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ClickFix"
-      ],
-      "first_seen": "2026-12-05 14:00:58 UTC"
-    },
-    {
-      "id": "d99fa85f844986b8",
-      "type": "domain",
-      "value": "relay.okodudu.ink",
-      "defanged": "relay[.]okodudu[.]ink",
-      "source": "ThreatFox",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "ConnectWise",
-        "rmm",
-        "ScreenConnect"
-      ],
-      "first_seen": "2026-12-05 14:00:43 UTC"
-    },
-    {
-      "id": "e66b975d3391fe0d",
-      "type": "ip:port",
-      "value": "89.37.100.68:8041",
-      "defanged": "89[.]37[.]100[.]68:8041",
-      "source": "ThreatFox",
-      "malware": "Unknown RAT",
-      "confidence": 75,
+      "value": "http://176.74.69.71:51914/bin.sh",
+      "defanged": "hxxp://176[.]74[.]69[.]71:51914/bin[.]sh",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "ConnectWise",
-        "rmm",
-        "ScreenConnect"
+        "32-bit",
+        "elf",
+        "mips",
+        "Mozi"
       ],
-      "first_seen": "2026-12-05 14:00:42 UTC"
+      "first_seen": "2026-12-07 14:09:05"
     },
     {
-      "id": "1aa8635055fe9467",
-      "type": "domain",
-      "value": "tefhvibe.com",
-      "defanged": "tefhvibe[.]com",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:58:52 UTC"
-    },
-    {
-      "id": "72a074c3be60c48f",
-      "type": "domain",
-      "value": "lloomify.com",
-      "defanged": "lloomify[.]com",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:58:52 UTC"
-    },
-    {
-      "id": "e6b38ab3aa99867c",
-      "type": "domain",
-      "value": "licrafta.com",
-      "defanged": "licrafta[.]com",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:58:52 UTC"
-    },
-    {
-      "id": "11abddce77f115ca",
-      "type": "domain",
-      "value": "terra00.tattoo",
-      "defanged": "terra00[.]tattoo",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:57:59 UTC"
-    },
-    {
-      "id": "4ecf9ab7192ae63b",
-      "type": "domain",
-      "value": "map404.tattoo",
-      "defanged": "map404[.]tattoo",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:57:59 UTC"
-    },
-    {
-      "id": "35308d5fbddcdace",
-      "type": "domain",
-      "value": "grid88.tattoo",
-      "defanged": "grid88[.]tattoo",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:57:59 UTC"
-    },
-    {
-      "id": "28bb0b56793a84c9",
-      "type": "domain",
-      "value": "geo360.tattoo",
-      "defanged": "geo360[.]tattoo",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:57:59 UTC"
-    },
-    {
-      "id": "f315f8b9262dcbd4",
-      "type": "domain",
-      "value": "atlas01.tattoo",
-      "defanged": "atlas01[.]tattoo",
-      "source": "ThreatFox",
-      "malware": "Remus",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "RemusStealer"
-      ],
-      "first_seen": "2026-12-05 13:57:59 UTC"
-    },
-    {
-      "id": "a4e9d13163595121",
-      "type": "ip:port",
-      "value": "157.230.153.201:40053",
-      "defanged": "157[.]230[.]153[.]201:40053",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:51 UTC"
-    },
-    {
-      "id": "92beb95fead45742",
-      "type": "ip:port",
-      "value": "157.230.153.201:38242",
-      "defanged": "157[.]230[.]153[.]201:38242",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:51 UTC"
-    },
-    {
-      "id": "8f521b43c93819e3",
-      "type": "ip:port",
-      "value": "157.230.153.201:41409",
-      "defanged": "157[.]230[.]153[.]201:41409",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:50 UTC"
-    },
-    {
-      "id": "400991468fba9e00",
-      "type": "ip:port",
-      "value": "45.150.195.157:38242",
-      "defanged": "45[.]150[.]195[.]157:38242",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:49 UTC"
-    },
-    {
-      "id": "ab42707bdbb1720a",
-      "type": "ip:port",
-      "value": "157.230.153.201:45909",
-      "defanged": "157[.]230[.]153[.]201:45909",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:49 UTC"
-    },
-    {
-      "id": "0db7cb96d89af274",
-      "type": "ip:port",
-      "value": "157.230.153.201:43659",
-      "defanged": "157[.]230[.]153[.]201:43659",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:49 UTC"
-    },
-    {
-      "id": "92a0055ece8f565c",
-      "type": "ip:port",
-      "value": "45.150.195.157:43659",
-      "defanged": "45[.]150[.]195[.]157:43659",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:48 UTC"
-    },
-    {
-      "id": "5d92ac80ce809710",
-      "type": "ip:port",
-      "value": "45.150.195.157:41409",
-      "defanged": "45[.]150[.]195[.]157:41409",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:48 UTC"
-    },
-    {
-      "id": "83a2e9c60b165b21",
-      "type": "ip:port",
-      "value": "45.150.195.157:40053",
-      "defanged": "45[.]150[.]195[.]157:40053",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:48 UTC"
-    },
-    {
-      "id": "e8dddfd4be9b9c74",
-      "type": "ip:port",
-      "value": "196.251.69.241:40053",
-      "defanged": "196[.]251[.]69[.]241:40053",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:47 UTC"
-    },
-    {
-      "id": "8f3386fa6e07728f",
-      "type": "ip:port",
-      "value": "196.251.69.241:38242",
-      "defanged": "196[.]251[.]69[.]241:38242",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:47 UTC"
-    },
-    {
-      "id": "0b0d2d11636f3aeb",
-      "type": "ip:port",
-      "value": "45.150.195.157:45909",
-      "defanged": "45[.]150[.]195[.]157:45909",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:47 UTC"
-    },
-    {
-      "id": "b2f0bd06e1658bf8",
-      "type": "ip:port",
-      "value": "196.251.69.241:45909",
-      "defanged": "196[.]251[.]69[.]241:45909",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:46 UTC"
-    },
-    {
-      "id": "96fc098362b27a8b",
-      "type": "ip:port",
-      "value": "196.251.69.241:43659",
-      "defanged": "196[.]251[.]69[.]241:43659",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:46 UTC"
-    },
-    {
-      "id": "f40c376ca0e5c687",
-      "type": "ip:port",
-      "value": "196.251.69.241:41409",
-      "defanged": "196[.]251[.]69[.]241:41409",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot",
-        "Mirai"
-      ],
-      "first_seen": "2026-12-05 13:56:46 UTC"
-    },
-    {
-      "id": "268fe18d02cc2cd7",
-      "type": "domain",
-      "value": "infectedchink.eth",
-      "defanged": "infectedchink[.]eth",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:45 UTC"
-    },
-    {
-      "id": "f5bf23afca6409bc",
-      "type": "domain",
-      "value": "chinkon.eth",
-      "defanged": "chinkon[.]eth",
-      "source": "ThreatFox",
-      "malware": "Mirai",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "ens",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:45 UTC"
-    },
-    {
-      "id": "2e6e431ee8c344fe",
-      "type": "ip:port",
-      "value": "164.90.199.134:23004",
-      "defanged": "164[.]90[.]199[.]134:23004",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:44 UTC"
-    },
-    {
-      "id": "ba472e9faaeae5f3",
-      "type": "ip:port",
-      "value": "164.90.199.134:25632",
-      "defanged": "164[.]90[.]199[.]134:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:42 UTC"
-    },
-    {
-      "id": "ac2adf79d29a38b5",
-      "type": "ip:port",
-      "value": "164.90.199.134:37610",
-      "defanged": "164[.]90[.]199[.]134:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:42 UTC"
-    },
-    {
-      "id": "835a0f0166aa9e6d",
-      "type": "ip:port",
-      "value": "164.90.199.134:36275",
-      "defanged": "164[.]90[.]199[.]134:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:41 UTC"
-    },
-    {
-      "id": "5872cdb722c6bac1",
-      "type": "ip:port",
-      "value": "164.90.199.134:32505",
-      "defanged": "164[.]90[.]199[.]134:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:41 UTC"
-    },
-    {
-      "id": "546d82da5985e289",
-      "type": "ip:port",
-      "value": "164.90.199.134:34532",
-      "defanged": "164[.]90[.]199[.]134:34532",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:41 UTC"
-    },
-    {
-      "id": "c2a51489daf11036",
-      "type": "ip:port",
-      "value": "164.90.199.134:44308",
-      "defanged": "164[.]90[.]199[.]134:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:40 UTC"
-    },
-    {
-      "id": "049cab885542ae3b",
-      "type": "ip:port",
-      "value": "164.90.199.134:58234",
-      "defanged": "164[.]90[.]199[.]134:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:40 UTC"
-    },
-    {
-      "id": "a0d3e79575479326",
-      "type": "ip:port",
-      "value": "164.90.199.134:36605",
-      "defanged": "164[.]90[.]199[.]134:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:40 UTC"
-    },
-    {
-      "id": "8e3e1fc92965b94e",
-      "type": "ip:port",
-      "value": "165.232.87.206:34532",
-      "defanged": "165[.]232[.]87[.]206:34532",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:39 UTC"
-    },
-    {
-      "id": "9b0f3dca55fc2368",
-      "type": "ip:port",
-      "value": "165.232.87.206:37610",
-      "defanged": "165[.]232[.]87[.]206:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:39 UTC"
-    },
-    {
-      "id": "2f57c3119f08f805",
-      "type": "ip:port",
-      "value": "165.232.87.206:23004",
-      "defanged": "165[.]232[.]87[.]206:23004",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:39 UTC"
-    },
-    {
-      "id": "f865eb6fa623efe0",
-      "type": "ip:port",
-      "value": "165.232.87.206:32505",
-      "defanged": "165[.]232[.]87[.]206:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:38 UTC"
-    },
-    {
-      "id": "581daa04ff05c811",
-      "type": "ip:port",
-      "value": "165.232.87.206:58234",
-      "defanged": "165[.]232[.]87[.]206:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:37 UTC"
-    },
-    {
-      "id": "d1453a39a01be471",
-      "type": "ip:port",
-      "value": "165.232.87.206:36605",
-      "defanged": "165[.]232[.]87[.]206:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:37 UTC"
-    },
-    {
-      "id": "416efae445dd7a51",
-      "type": "ip:port",
-      "value": "209.97.140.132:37610",
-      "defanged": "209[.]97[.]140[.]132:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:36 UTC"
-    },
-    {
-      "id": "ea4872419ba1db15",
-      "type": "ip:port",
-      "value": "165.232.87.206:36275",
-      "defanged": "165[.]232[.]87[.]206:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:36 UTC"
-    },
-    {
-      "id": "45b5ed227d594f13",
-      "type": "ip:port",
-      "value": "209.97.140.132:23004",
-      "defanged": "209[.]97[.]140[.]132:23004",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:35 UTC"
-    },
-    {
-      "id": "deac2ce20c7cb072",
-      "type": "ip:port",
-      "value": "209.97.140.132:34532",
-      "defanged": "209[.]97[.]140[.]132:34532",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:34 UTC"
-    },
-    {
-      "id": "c0bdb9d4ad0849f0",
-      "type": "ip:port",
-      "value": "209.97.140.132:36605",
-      "defanged": "209[.]97[.]140[.]132:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:33 UTC"
-    },
-    {
-      "id": "ab406a9425aedcc1",
-      "type": "ip:port",
-      "value": "209.97.140.132:36275",
-      "defanged": "209[.]97[.]140[.]132:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:33 UTC"
-    },
-    {
-      "id": "9702ebdac24e6f70",
-      "type": "ip:port",
-      "value": "209.97.140.132:44308",
-      "defanged": "209[.]97[.]140[.]132:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:32 UTC"
-    },
-    {
-      "id": "5e691296c8066cd3",
-      "type": "ip:port",
-      "value": "209.97.140.132:58234",
-      "defanged": "209[.]97[.]140[.]132:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:32 UTC"
-    },
-    {
-      "id": "f479d5bbe80adf35",
-      "type": "ip:port",
-      "value": "139.59.89.221:32505",
-      "defanged": "139[.]59[.]89[.]221:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:31 UTC"
-    },
-    {
-      "id": "52cf099444298954",
-      "type": "ip:port",
-      "value": "139.59.89.221:25632",
-      "defanged": "139[.]59[.]89[.]221:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:31 UTC"
-    },
-    {
-      "id": "5c97f0038af1cfcc",
-      "type": "ip:port",
-      "value": "139.59.89.221:37610",
-      "defanged": "139[.]59[.]89[.]221:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:31 UTC"
-    },
-    {
-      "id": "6191fa90bf003d8a",
-      "type": "ip:port",
-      "value": "139.59.89.221:7061",
-      "defanged": "139[.]59[.]89[.]221:7061",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:30 UTC"
-    },
-    {
-      "id": "c50fed5ee16be5e2",
-      "type": "ip:port",
-      "value": "139.59.89.221:36275",
-      "defanged": "139[.]59[.]89[.]221:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:29 UTC"
-    },
-    {
-      "id": "f00b83e39ae953fb",
-      "type": "ip:port",
-      "value": "139.59.89.221:34532",
-      "defanged": "139[.]59[.]89[.]221:34532",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:29 UTC"
-    },
-    {
-      "id": "fde452e0a86ac24a",
-      "type": "ip:port",
-      "value": "134.209.30.88:23004",
-      "defanged": "134[.]209[.]30[.]88:23004",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:27 UTC"
-    },
-    {
-      "id": "3c59a554db101890",
-      "type": "ip:port",
-      "value": "139.59.89.221:44308",
-      "defanged": "139[.]59[.]89[.]221:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:27 UTC"
-    },
-    {
-      "id": "b2da9733d427d8aa",
-      "type": "ip:port",
-      "value": "139.59.89.221:58234",
-      "defanged": "139[.]59[.]89[.]221:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:27 UTC"
-    },
-    {
-      "id": "c820326636508729",
-      "type": "ip:port",
-      "value": "134.209.30.88:32505",
-      "defanged": "134[.]209[.]30[.]88:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:26 UTC"
-    },
-    {
-      "id": "dc7a899dec95d837",
-      "type": "ip:port",
-      "value": "134.209.30.88:25632",
-      "defanged": "134[.]209[.]30[.]88:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:26 UTC"
-    },
-    {
-      "id": "3417b3f39c05818a",
-      "type": "ip:port",
-      "value": "134.209.30.88:37610",
-      "defanged": "134[.]209[.]30[.]88:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:26 UTC"
-    },
-    {
-      "id": "91935fe7026b4de3",
-      "type": "ip:port",
-      "value": "134.209.30.88:36605",
-      "defanged": "134[.]209[.]30[.]88:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:25 UTC"
-    },
-    {
-      "id": "2fc918b107c47de5",
-      "type": "ip:port",
-      "value": "134.209.30.88:36275",
-      "defanged": "134[.]209[.]30[.]88:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:25 UTC"
-    },
-    {
-      "id": "a8a4a9c0eaf2a6fb",
-      "type": "ip:port",
-      "value": "159.223.40.149:37610",
-      "defanged": "159[.]223[.]40[.]149:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:24 UTC"
-    },
-    {
-      "id": "3c12334c457b6e05",
-      "type": "ip:port",
-      "value": "159.223.40.149:23004",
-      "defanged": "159[.]223[.]40[.]149:23004",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:24 UTC"
-    },
-    {
-      "id": "de4f2f4d64bf38f3",
-      "type": "ip:port",
-      "value": "134.209.30.88:44308",
-      "defanged": "134[.]209[.]30[.]88:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:24 UTC"
-    },
-    {
-      "id": "d79a44be4a5c00aa",
-      "type": "ip:port",
-      "value": "134.209.30.88:58234",
-      "defanged": "134[.]209[.]30[.]88:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:24 UTC"
-    },
-    {
-      "id": "55a2c55b4b4d6b45",
-      "type": "ip:port",
-      "value": "159.223.40.149:36605",
-      "defanged": "159[.]223[.]40[.]149:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:23 UTC"
-    },
-    {
-      "id": "966160d28cedcefb",
-      "type": "ip:port",
-      "value": "159.223.40.149:36275",
-      "defanged": "159[.]223[.]40[.]149:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:23 UTC"
-    },
-    {
-      "id": "5bda74f91d85a3c3",
-      "type": "ip:port",
-      "value": "159.223.40.149:25632",
-      "defanged": "159[.]223[.]40[.]149:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:23 UTC"
-    },
-    {
-      "id": "be906dfdefda477d",
-      "type": "ip:port",
-      "value": "5.223.83.249:23004",
-      "defanged": "5[.]223[.]83[.]249:23004",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:22 UTC"
-    },
-    {
-      "id": "b4a554db34dad872",
-      "type": "ip:port",
-      "value": "159.223.40.149:58234",
-      "defanged": "159[.]223[.]40[.]149:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:22 UTC"
-    },
-    {
-      "id": "823c9879247a9680",
-      "type": "ip:port",
-      "value": "5.223.83.249:34532",
-      "defanged": "5[.]223[.]83[.]249:34532",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:21 UTC"
-    },
-    {
-      "id": "97a112e3055b5d71",
-      "type": "ip:port",
-      "value": "159.223.40.149:44308",
-      "defanged": "159[.]223[.]40[.]149:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:21 UTC"
-    },
-    {
-      "id": "0b0b36bd9b094d53",
-      "type": "ip:port",
-      "value": "5.223.83.249:36605",
-      "defanged": "5[.]223[.]83[.]249:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:19 UTC"
-    },
-    {
-      "id": "c2efea62e18cd2e0",
-      "type": "ip:port",
-      "value": "5.223.83.249:36275",
-      "defanged": "5[.]223[.]83[.]249:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:19 UTC"
-    },
-    {
-      "id": "cd9478720f2d6bee",
-      "type": "ip:port",
-      "value": "5.223.83.249:32505",
-      "defanged": "5[.]223[.]83[.]249:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:19 UTC"
-    },
-    {
-      "id": "ec7dc9d180243f4d",
-      "type": "ip:port",
-      "value": "188.166.172.82:37610",
-      "defanged": "188[.]166[.]172[.]82:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:18 UTC"
-    },
-    {
-      "id": "f9e0472bc1cf837e",
-      "type": "ip:port",
-      "value": "5.223.83.249:44308",
-      "defanged": "5[.]223[.]83[.]249:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:18 UTC"
-    },
-    {
-      "id": "ebee8535658e9173",
-      "type": "ip:port",
-      "value": "5.223.83.249:58234",
-      "defanged": "5[.]223[.]83[.]249:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:18 UTC"
-    },
-    {
-      "id": "21946998a83b72b4",
-      "type": "ip:port",
-      "value": "188.166.172.82:25632",
-      "defanged": "188[.]166[.]172[.]82:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:17 UTC"
-    },
-    {
-      "id": "67ccd1c12ab8b08c",
-      "type": "ip:port",
-      "value": "188.166.172.82:36605",
-      "defanged": "188[.]166[.]172[.]82:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:16 UTC"
-    },
-    {
-      "id": "715fdccd00a8ef24",
-      "type": "ip:port",
-      "value": "188.166.172.82:36275",
-      "defanged": "188[.]166[.]172[.]82:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:16 UTC"
-    },
-    {
-      "id": "fb2bdd90ea7b385e",
-      "type": "ip:port",
-      "value": "188.166.172.82:32505",
-      "defanged": "188[.]166[.]172[.]82:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:16 UTC"
-    },
-    {
-      "id": "ddbe7b1e60396810",
-      "type": "ip:port",
-      "value": "188.166.172.82:34532",
-      "defanged": "188[.]166[.]172[.]82:34532",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:16 UTC"
-    },
-    {
-      "id": "20d6a382ad071831",
-      "type": "ip:port",
-      "value": "188.166.172.82:44308",
-      "defanged": "188[.]166[.]172[.]82:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:15 UTC"
-    },
-    {
-      "id": "381735465af91847",
-      "type": "ip:port",
-      "value": "188.166.172.82:58234",
-      "defanged": "188[.]166[.]172[.]82:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:15 UTC"
-    },
-    {
-      "id": "8aa7d045fd93579a",
-      "type": "ip:port",
-      "value": "178.128.172.58:32505",
-      "defanged": "178[.]128[.]172[.]58:32505",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:14 UTC"
-    },
-    {
-      "id": "08cee65a0f124b6a",
-      "type": "ip:port",
-      "value": "178.128.172.58:25632",
-      "defanged": "178[.]128[.]172[.]58:25632",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:14 UTC"
-    },
-    {
-      "id": "bfd2bcad7838439d",
-      "type": "ip:port",
-      "value": "178.128.172.58:37610",
-      "defanged": "178[.]128[.]172[.]58:37610",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:14 UTC"
-    },
-    {
-      "id": "1525b76c404322e5",
-      "type": "ip:port",
-      "value": "178.128.172.58:36605",
-      "defanged": "178[.]128[.]172[.]58:36605",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:13 UTC"
-    },
-    {
-      "id": "21f41ae0ecf03bfd",
-      "type": "ip:port",
-      "value": "178.128.172.58:36275",
-      "defanged": "178[.]128[.]172[.]58:36275",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:13 UTC"
-    },
-    {
-      "id": "c7279cc6e038eab4",
-      "type": "ip:port",
-      "value": "178.128.172.58:58234",
-      "defanged": "178[.]128[.]172[.]58:58234",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:04 UTC"
-    },
-    {
-      "id": "6991dc867a5472be",
-      "type": "domain",
-      "value": "pineapple.nvms9000.su",
-      "defanged": "pineapple[.]nvms9000[.]su",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:03 UTC"
-    },
-    {
-      "id": "c585d1c5dbcdbc0f",
-      "type": "ip:port",
-      "value": "178.128.172.58:44308",
-      "defanged": "178[.]128[.]172[.]58:44308",
-      "source": "ThreatFox",
-      "malware": "Drifter",
-      "confidence": 90,
-      "severity": "critical",
-      "tags": [
-        "drifter",
-        "honeypot"
-      ],
-      "first_seen": "2026-12-05 13:56:03 UTC"
-    },
-    {
-      "id": "2476287fa3f56326",
-      "type": "domain",
-      "value": "alikhlaspunden.e-pantiasuhan.com",
-      "defanged": "alikhlaspunden[.]e-pantiasuhan[.]com",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 13:55:10 UTC"
-    },
-    {
-      "id": "e4ea0774c409df5d",
-      "type": "ip:port",
-      "value": "150.241.66.170:443",
-      "defanged": "150[.]241[.]66[.]170:443",
-      "source": "ThreatFox",
-      "malware": "WARDENStealer",
-      "confidence": 75,
-      "severity": "high",
-      "tags": [
-        "WARDENStealer"
-      ],
-      "first_seen": "2026-12-05 13:51:39 UTC"
-    },
-    {
-      "id": "b9b05cf3e4db71e3",
-      "type": "domain",
-      "value": "tunnel-activation.cc",
-      "defanged": "tunnel-activation[.]cc",
-      "source": "ThreatFox",
-      "malware": "WARDENStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [],
-      "first_seen": "2026-12-05 13:50:59 UTC"
-    },
-    {
-      "id": "6601441832f1864a",
-      "type": "domain",
-      "value": "tunnel-gateway.sbs",
-      "defanged": "tunnel-gateway[.]sbs",
-      "source": "ThreatFox",
-      "malware": "WARDENStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [],
-      "first_seen": "2026-12-05 13:50:59 UTC"
-    },
-    {
-      "id": "8c54ea15c874f32a",
-      "type": "domain",
-      "value": "fck-yuo-pidor-ru.info",
-      "defanged": "fck-yuo-pidor-ru[.]info",
-      "source": "ThreatFox",
-      "malware": "WARDENStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "WARDENStealer"
-      ],
-      "first_seen": "2026-12-05 13:50:09 UTC"
-    },
-    {
-      "id": "9813031f24851284",
-      "type": "domain",
-      "value": "downloads.getmonero.org",
-      "defanged": "downloads[.]getmonero[.]org",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "fake-wallet",
-        "FeatherWallet",
-        "monero"
-      ],
-      "first_seen": "2026-12-05 13:46:28 UTC"
-    },
-    {
-      "id": "560166b3892c53f0",
+      "id": "3b3cb287ccf542f1",
       "type": "url",
-      "value": "https://downloads.getmonero.org/cli/androidarm7",
-      "defanged": "hxxps://downloads[.]getmonero[.]org/cli/androidarm7",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "severity": "critical",
+      "value": "http://120.84.212.39:47456/i",
+      "defanged": "hxxp://120[.]84[.]212[.]39:47456/i",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
       "tags": [
-        "fake-wallet",
-        "FeatherWallet",
-        "monero"
+        "None"
       ],
-      "first_seen": "2026-12-05 13:46:28 UTC"
+      "first_seen": "2026-12-07 14:02:15"
     },
     {
-      "id": "75c9c0a78c603089",
+      "id": "0e8219cb761772c1",
       "type": "url",
-      "value": "https://downloads.getmonero.org/cli/linux64",
-      "defanged": "hxxps://downloads[.]getmonero[.]org/cli/linux64",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "severity": "critical",
+      "value": "http://165.98.19.170:41953/i",
+      "defanged": "hxxp://165[.]98[.]19[.]170:41953/i",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
       "tags": [
-        "fake-wallet",
-        "FeatherWallet",
-        "monero"
+        "None"
       ],
-      "first_seen": "2026-12-05 13:46:27 UTC"
+      "first_seen": "2026-12-07 14:02:05"
     },
     {
-      "id": "a735fda966f55edb",
+      "id": "45dddc5f75a6007c",
       "type": "url",
-      "value": "https://downloads.getmonero.org/cli/freebsd64",
-      "defanged": "hxxps://downloads[.]getmonero[.]org/cli/freebsd64",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "fake-wallet",
-        "FeatherWallet",
-        "monero"
-      ],
-      "first_seen": "2026-12-05 13:46:27 UTC"
-    },
-    {
-      "id": "1865295f3c9fbd99",
-      "type": "ip:port",
-      "value": "45.227.253.132:60205",
-      "defanged": "45[.]227[.]253[.]132:60205",
-      "source": "ThreatFox",
-      "malware": "Cobalt Strike",
-      "confidence": 75,
+      "value": "http://42.58.46.140:57288/i",
+      "defanged": "hxxp://42[.]58[.]46[.]140:57288/i",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "CobaltStrike",
-        "drb-ra",
-        "modat"
+        "None"
       ],
-      "first_seen": "2026-12-05 13:46:17 UTC"
+      "first_seen": "2026-12-07 14:02:05"
     },
     {
-      "id": "4ce0c9015ea54baf",
-      "type": "domain",
-      "value": "alexyelverton.com",
-      "defanged": "alexyelverton[.]com",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 13:44:17 UTC"
-    },
-    {
-      "id": "18557e53441ae416",
-      "type": "domain",
-      "value": "alexmassimo.eu",
-      "defanged": "alexmassimo[.]eu",
-      "source": "ThreatFox",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "first_seen": "2026-12-05 13:43:52 UTC"
-    },
-    {
-      "id": "0f1b9f570ac6d010",
-      "type": "sha256_hash",
-      "value": "7e5214b94352dcad306db0437c57fd453f743eec1ebe25bcccb4a0902c152304",
-      "defanged": "7e5214b94352dcad306db0437c57fd453f743eec1ebe25bcccb4a0902c152304",
-      "source": "ThreatFox",
-      "malware": "AMOS",
-      "confidence": 100,
-      "severity": "critical",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "first_seen": "2026-12-05 13:36:09 UTC"
-    },
-    {
-      "id": "c771bf63bbe32505",
-      "type": "sha256_hash",
-      "value": "690a55f49264c2d1963f68bcf0f64c268121d578295e93007890e3b84cf5da2a",
-      "defanged": "690a55f49264c2d1963f68bcf0f64c268121d578295e93007890e3b84cf5da2a",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
+      "id": "3fdb172da6b200f2",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/michac789/ngs-living-pictures/refs/heads/main/init",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/michac789/ngs-living-pictures/refs/heads/main/init",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "SnoopyTriage"
+        "DEVPOPPER",
+        "github",
+        "js",
+        "TxDataHiding"
       ],
-      "first_seen": "2026-12-05 13:35:33 UTC"
+      "first_seen": "2026-12-07 13:50:11"
     },
     {
-      "id": "7dbbd1b69c441508",
-      "type": "sha256_hash",
-      "value": "5c881f1797526cdedf2ba2b5d9fd71cba5b386019ef4b6e51dce9ac70ef2b5a6",
-      "defanged": "5c881f1797526cdedf2ba2b5d9fd71cba5b386019ef4b6e51dce9ac70ef2b5a6",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
+      "id": "179034329b67f37e",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/Susadi11/EV-Charging-Mobile/refs/heads/main/app/src/operator/java/com/example/evcharging/view/profile/fragments/public/fonts/fa-solid-700.ttf",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/Susadi11/EV-Charging-Mobile/refs/heads/main/app/src/operator/java/com/example/evcharging/view/profile/fragments/public/fonts/fa-solid-700[.]ttf",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "SnoopyTriage"
+        "DEVPOPPER",
+        "github",
+        "js",
+        "VSCode"
       ],
-      "first_seen": "2026-12-05 13:35:30 UTC"
+      "first_seen": "2026-12-07 13:50:08"
     },
     {
-      "id": "6c6a38b105e49ad3",
-      "type": "sha256_hash",
-      "value": "4e663f818300fdd9b230e116a8016fdb8bb98934ee744711ab73462e2a397ed7",
-      "defanged": "4e663f818300fdd9b230e116a8016fdb8bb98934ee744711ab73462e2a397ed7",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
+      "id": "8eedc33017b9450d",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/michac789/michac789/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/michac789/michac789/refs/heads/main/public/fonts/fa-solid-700[.]ttf",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "SnoopyTriage"
+        "DEVPOPPER",
+        "github",
+        "js",
+        "VSCode"
       ],
-      "first_seen": "2026-12-05 13:35:27 UTC"
+      "first_seen": "2026-12-07 13:50:07"
     },
     {
-      "id": "b9bfa8a56d532a22",
-      "type": "sha256_hash",
-      "value": "47184560240debe7012b3a182ef4578061bf581c805414bb70ab2304ac0c5c75",
-      "defanged": "47184560240debe7012b3a182ef4578061bf581c805414bb70ab2304ac0c5c75",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
+      "id": "613a3e84381cd90a",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/harshalsawatkar/DataX/refs/heads/main/tailwind.config.js",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/harshalsawatkar/DataX/refs/heads/main/tailwind[.]config[.]js",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "SnoopyTriage"
+        "DEVPOPPER",
+        "github",
+        "js",
+        "TxDataHiding"
       ],
-      "first_seen": "2026-12-05 13:35:25 UTC"
+      "first_seen": "2026-12-07 13:50:07"
     },
     {
-      "id": "8bf24333237af6b6",
-      "type": "sha256_hash",
-      "value": "10dd403adeebe68d02125e6721f0989b1152767180944e32a85340e9213e3191",
-      "defanged": "10dd403adeebe68d02125e6721f0989b1152767180944e32a85340e9213e3191",
-      "source": "ThreatFox",
-      "malware": "Unknown malware",
-      "confidence": 75,
+      "id": "6b83552a1fe27d91",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/michac789/GithubPages-Trial/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/michac789/GithubPages-Trial/refs/heads/main/public/fonts/fa-solid-700[.]ttf",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
       "severity": "high",
       "tags": [
-        "SnoopyTriage"
+        "DEVPOPPER",
+        "github",
+        "js",
+        "VSCode"
       ],
-      "first_seen": "2026-12-05 13:35:17 UTC"
+      "first_seen": "2026-12-07 13:50:06"
     },
     {
-      "id": "7d7999ec7f06066f",
-      "type": "sha256_hash",
-      "value": "b8e5048813ee7a73e9267204d4b4b7dfc610e1e10cd49c025d16f561eab48a80",
-      "defanged": "b8e5048813ee7a73e9267204d4b4b7dfc610e1e10cd49c025d16f561eab48a80",
-      "source": "ThreatFox",
-      "malware": "AMOS",
-      "confidence": 100,
-      "severity": "critical",
+      "id": "a425fa72cab25eaa",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/iamRazzakk/PH-M-T-2/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/iamRazzakk/PH-M-T-2/refs/heads/main/public/fonts/fa-solid-700[.]ttf",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
       "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
+        "DEVPOPPER",
+        "github",
+        "js",
+        "VSCode"
       ],
-      "first_seen": "2026-12-05 13:34:07 UTC"
+      "first_seen": "2026-12-07 13:50:06"
+    },
+    {
+      "id": "6b1723e12e30af18",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/md-abunayem/Redis_Learning_Journey/refs/heads/main/01-local-setup-to-learn-redis/src/public/fonts/fa-solid-700.ttf",
+      "defanged": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/Redis_Learning_Journey/refs/heads/main/01-local-setup-to-learn-redis/src/public/fonts/fa-solid-700[.]ttf",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "VSCode"
+      ],
+      "first_seen": "2026-12-07 13:50:06"
+    },
+    {
+      "id": "dbd02fabbacdaa10",
+      "type": "url",
+      "value": "http://182.117.54.49:39072/i",
+      "defanged": "hxxp://182[.]117[.]54[.]49:39072/i",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "Mozi"
+      ],
+      "first_seen": "2026-12-07 13:47:12"
+    },
+    {
+      "id": "0149f2b2afd8ccdf",
+      "type": "url",
+      "value": "http://190.153.146.150:55551/bin.sh",
+      "defanged": "hxxp://190[.]153[.]146[.]150:55551/bin[.]sh",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "None"
+      ],
+      "first_seen": "2026-12-07 13:47:08"
+    },
+    {
+      "id": "e31c36e5297795bd",
+      "type": "url",
+      "value": "http://103.87.194.104:42048/bin.sh",
+      "defanged": "hxxp://103[.]87[.]194[.]104:42048/bin[.]sh",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "Mozi"
+      ],
+      "first_seen": "2026-12-07 13:47:06"
+    },
+    {
+      "id": "d1efb816f1e703a1",
+      "type": "url",
+      "value": "http://42.58.46.140:57288/bin.sh",
+      "defanged": "hxxp://42[.]58[.]46[.]140:57288/bin[.]sh",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "32-bit",
+        "elf",
+        "mips",
+        "Mozi"
+      ],
+      "first_seen": "2026-12-07 13:41:12"
+    },
+    {
+      "id": "ce6fba861a4e1ede",
+      "type": "url",
+      "value": "https://github.com/henrytjjm/GMGN.A/releases/download/v1.0.0/GMGN-desktop-installer_v1.0.0.bat",
+      "defanged": "hxxps://github[.]com/henrytjjm/GMGN[.]A/releases/download/v1[.]0[.]0/GMGN-desktop-installer_v1[.]0[.]0[.]bat",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "dropper",
+        "github"
+      ],
+      "first_seen": "2026-12-07 13:37:07"
+    },
+    {
+      "id": "94ee157fec4dfbf5",
+      "type": "url",
+      "value": "http://196.189.3.1:52035/bin.sh",
+      "defanged": "hxxp://196[.]189[.]3[.]1:52035/bin[.]sh",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "32-bit",
+        "arm",
+        "elf",
+        "Mozi"
+      ],
+      "first_seen": "2026-12-07 13:27:12"
+    },
+    {
+      "id": "0239222d91439fa3",
+      "type": "url",
+      "value": "http://93.115.172.195:18443/xmrig/x64?t=45309e1dec4113d6",
+      "defanged": "hxxp://93[.]115[.]172[.]195:18443/xmrig/x64?t=45309e1dec4113d6",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 60,
+      "severity": "medium",
+      "tags": [
+        "elf",
+        "honeypot",
+        "x86-64"
+      ],
+      "first_seen": "2026-12-07 13:23:19"
+    },
+    {
+      "id": "1db5621f7f81b4e4",
+      "type": "url",
+      "value": "https://c.tvbox2.org/gooll/gooll.html",
+      "defanged": "hxxps://c[.]tvbox2[.]org/gooll/gooll[.]html",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "exploit-loader",
+        "html"
+      ],
+      "first_seen": "2026-12-07 13:23:10"
+    },
+    {
+      "id": "f6e9e387587fc0b8",
+      "type": "url",
+      "value": "https://dxx.kipifs.icu/DvnX.zip",
+      "defanged": "hxxps://dxx[.]kipifs[.]icu/DvnX[.]zip",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 80,
+      "severity": "high",
+      "tags": [
+        "dvx.to",
+        "Password-protected",
+        "zip"
+      ],
+      "first_seen": "2026-12-07 13:23:08"
+    },
+    {
+      "id": "6807fb70c9a317ca",
+      "type": "url",
+      "value": "http://45.198.224.189:8090/ag/162.222.24.252",
+      "defanged": "hxxp://45[.]198[.]224[.]189:8090/ag/162[.]222[.]24[.]252",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 60,
+      "severity": "medium",
+      "tags": [
+        "honeypot",
+        "shell-script"
+      ],
+      "first_seen": "2026-12-07 13:23:04"
+    },
+    {
+      "id": "f774909fe18a7754",
+      "type": "url",
+      "value": "http://45.198.224.189:8090/ag2/162.222.24.252",
+      "defanged": "hxxp://45[.]198[.]224[.]189:8090/ag2/162[.]222[.]24[.]252",
+      "source": "URLhaus",
+      "malware": "malware_download",
+      "confidence": 60,
+      "severity": "medium",
+      "tags": [
+        "honeypot",
+        "shell-script"
+      ],
+      "first_seen": "2026-12-07 13:23:04"
     },
     {
       "id": "4bdf602e509aeb77",
@@ -90873,7 +88386,7 @@
       "confidence": 80,
       "severity": "high",
       "tags": [
-        "None"
+        "Mozi"
       ],
       "first_seen": "2026-12-07 13:17:06"
     },
@@ -90887,7 +88400,7 @@
       "confidence": 80,
       "severity": "high",
       "tags": [
-        "None"
+        "Mozi"
       ],
       "first_seen": "2026-12-07 13:17:06"
     },
@@ -93795,394 +91308,6 @@
         "VSCode"
       ],
       "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "15c80de48513bfd8",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/World_Memory_Challenge/refs/heads/main/eslint.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/World_Memory_Challenge/refs/heads/main/eslint[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "f88dffca39efc014",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/ahmadtahir1399/ecommerce/refs/heads/main/postcss.config.mjs",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/ahmadtahir1399/ecommerce/refs/heads/main/postcss[.]config[.]mjs",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "eb03171694d27337",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/ahmadtahir1399/pre-renewal-autopilot/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/ahmadtahir1399/pre-renewal-autopilot/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "07678b0edd56f6d2",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/game_server/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/game_server/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "47f1ea317cc28122",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Mohammed-App-creater/Lab-Project-Frontend/refs/heads/master/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Mohammed-App-creater/Lab-Project-Frontend/refs/heads/master/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "78517d9b76344816",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/FullStack-FontEnd-Module-1/refs/heads/main/tailwind.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/FullStack-FontEnd-Module-1/refs/heads/main/tailwind[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "2a606a21da666d43",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/blood_charity_frontend/refs/heads/main/vite.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/blood_charity_frontend/refs/heads/main/vite[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "613d3228e6a14d36",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/World_Memory_Challenge/refs/heads/main/postcss.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/World_Memory_Challenge/refs/heads/main/postcss[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "3b312814eb9a189a",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/FullStack-Module-3-Redux/refs/heads/main/postcss.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/FullStack-Module-3-Redux/refs/heads/main/postcss[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:26"
-    },
-    {
-      "id": "03c1b709b657e2ad",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/thefrank_sims_backend/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/thefrank_sims_backend/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "9fe8d889ee93af84",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Faisal-Khan-dev/SMIT-batch-14-Assignments/refs/heads/main/Assignment%2001/images/public/fonts/fa-solid-700.ttf",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Faisal-Khan-dev/SMIT-batch-14-Assignments/refs/heads/main/Assignment%2001/images/public/fonts/fa-solid-700[.]ttf",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "VSCode"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "60fc6a4323afa04c",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/Rishab-Dashboard/refs/heads/main/postcss.config.mjs",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/Rishab-Dashboard/refs/heads/main/postcss[.]config[.]mjs",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "ec814d8276150962",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/FullStack-FontEnd-Module-1/refs/heads/main/postcss.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/FullStack-FontEnd-Module-1/refs/heads/main/postcss[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "69275194b5342d08",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/ahmadtahir1399/MegaBlog/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/ahmadtahir1399/MegaBlog/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "1a7ae191e43adbdd",
-      "type": "url",
-      "value": "http://61.52.150.154:59011/bin.sh",
-      "defanged": "hxxp://61[.]52[.]150[.]154:59011/bin[.]sh",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "Mozi"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "f0f32cf863894608",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/ahmadtahir1399/ecommerce/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/ahmadtahir1399/ecommerce/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "117397727ff64d59",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/ahmadtahir1399/Dueloop/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/ahmadtahir1399/Dueloop/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "d0a684ad105b5355",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/multi-step-form/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/multi-step-form/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:25"
-    },
-    {
-      "id": "c978e3e0ce1d5867",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/FullStack-Module-3-Redux/refs/heads/main/tailwind.config.js",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/FullStack-Module-3-Redux/refs/heads/main/tailwind[.]config[.]js",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:24"
-    },
-    {
-      "id": "f950e7a53cfb824d",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/luxtables-backend-main/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/luxtables-backend-main/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:24"
-    },
-    {
-      "id": "8eeeff8c88eaeb60",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/wer-rtc-callig-frontend/refs/heads/main/init",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/wer-rtc-callig-frontend/refs/heads/main/init",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:24"
-    },
-    {
-      "id": "e399ffc10c9b2cb4",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/Rana16468/PH-NextJS-2/refs/heads/main/postcss.config.mjs",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/Rana16468/PH-NextJS-2/refs/heads/main/postcss[.]config[.]mjs",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:23"
-    },
-    {
-      "id": "559a97238f36e837",
-      "type": "url",
-      "value": "https://raw.githubusercontent.com/ahmadtahir1399/scriptor/refs/heads/main/eslint.config.mjs",
-      "defanged": "hxxps://raw[.]githubusercontent[.]com/ahmadtahir1399/scriptor/refs/heads/main/eslint[.]config[.]mjs",
-      "source": "URLhaus",
-      "malware": "malware_download",
-      "confidence": 80,
-      "severity": "high",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "TxDataHiding"
-      ],
-      "first_seen": "2026-12-07 11:21:21"
     }
   ]
 }
