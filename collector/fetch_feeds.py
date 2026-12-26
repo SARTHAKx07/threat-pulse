@@ -4,14 +4,37 @@ import io
 import json
 import os
 import re
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from dotenv import load_dotenv
 import requests
 
+
 load_dotenv()
 AUTH_KEY = os.getenv("ABUSECH_AUTH_KEY", "").strip()
 OUTPUT_FILE = Path("public/data/indicators.json")
+
+
+def fetch_with_retry(url: str, timeout: int = 180, retries: int = 3) -> str:
+    for attempt in range(1, retries + 1):
+        try:
+            with requests.get(url, stream=True, timeout=timeout) as resp:
+                resp.raise_for_status()
+                chunks = []
+                for chunk in resp.iter_content(chunk_size=1024 * 1024):
+                    if chunk:
+                        chunks.append(chunk)
+                return b"".join(chunks).decode("utf-8", errors="replace")
+        except (
+            requests.exceptions.ChunkedEncodingError,
+            requests.exceptions.ConnectionError,
+            requests.exceptions.Timeout,
+        ) as e:
+            print(f"Attempt {attempt}/{retries} failed for URLhaus: {e}")
+            if attempt == retries:
+                raise
+            time.sleep(5 * attempt)
 
 
 def defang(value: str, ioc_type: str) -> str:
@@ -60,11 +83,10 @@ def fetch_threatfox(auth_key: str) -> list[dict]:
 
 def fetch_urlhaus(auth_key: str, limit: int = 200) -> list[dict]:
     url = f"https://urlhaus-api.abuse.ch/v2/files/exports/{auth_key}/recent.csv"
-    resp = requests.get(url, timeout=25)
-    resp.raise_for_status()
+    text = fetch_with_retry(url, timeout=180, retries=3)
 
     # URLhaus CSV exports start with '#' comment lines; strip them before parsing
-    lines = [line for line in resp.text.splitlines() if line and not line.startswith("#")]
+    lines = [line for line in text.splitlines() if line and not line.startswith("#")]
     if not lines:
         return []
 
